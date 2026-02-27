@@ -16,11 +16,13 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 ## 数据来源
 
 ### 1. X (Twitter) - 通过 Grok API
+
+使用 x_fetcher.py 脚本调用 Grok API：
 - 获取 X 上 AI 相关热门推文
 - 从关注列表获取博主最近发的 AI 相关推文
-- 使用 x_fetcher.py 脚本
 
 ### 2. WebSearch 搜索（并行）
+
 ```
 # 模型厂商动态
 Anthropic Claude OR OpenAI GPT update 2026
@@ -35,50 +37,103 @@ Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
 AI research DeepMind OR Meta AI 2026
 ```
 
-## 执行流程
+## 输出格式
 
-### 第一步：获取 X 内容
-使用 x_fetcher.py 调用 Grok API 获取：
-- X AI 热门推文
-
-### 第二步：并行 WebSearch 搜索
-- 模型厂商动态
-- 新产品/创业公司
-- 社区讨论
-- 研究动态
-
-### 第三步：整理输出
-
-```
+```markdown
 ## 今日AI热点 - MMDD
 
 ---
 
 ### 🔥 X AI 热门
-从Grok获取的X热门推文，必须有x.com链接
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+---
 
 ### 🏢 模型厂商动态
-...
 
-### 🚀 新产品/创业公司
-...
+1. **[更新内容]**
+   - 厂商：Anthropic / OpenAI / Google
+   - 原文：[官方博客](https://具体URL)
+   - 要点：关键变化
+
+2. **[更新内容]**
+   - 厂商：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+3. **[更新内容]**
+   - 厂商：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+---
+
+### 🚀 创业公司/新产品
+
+1. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+2. **[产品名]** - 一句话描述
+   - 原文：[链接](https://...)
+   - 热度：⬆️ N upvotes
+
+3. **[产品名]** - 一句话描述
+   - 原文：[链接](https://...)
+   - 热度：⬆️ N upvotes
+
+---
 
 ### 🔬 AI研究/学术
-...
+
+1. **[论文/博客标题]**
+   - 来源：DeepMind / Meta AI / arXiv
+   - 原文：[链接](https://具体URL)
+   - 要点：核心发现
+
+2. **[论文/博客标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+---
 
 ### 💬 社区热议
-...
+
+1. **[讨论标题]**
+   - 来源：r/ClaudeAI / Hacker News
+   - 原文：[帖子链接](https://具体URL)
+   - 热度：⬆️ upvotes | 💬 comments
+
+2. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
+
+3. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
 ```
 
 ## 输出要求
 
-| 分类 | 数量 |
-|------|------|
-| X AI 热门 | 3条，必须有x.com链接 |
-| 模型厂商动态 | 3条 |
-| 新产品 | 3条 |
-| 研究动态 | 2条 |
-| 社区热议 | 3条 |
-
-- 每条必须有原文链接（完整URL）
+- **X AI 热门**：必须来自 x.com（具体推文链接），有作者和热度数据
+- **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
+- 按5个分类整理：X热门、厂商动态、新产品、研究、社区
 - 必须用中文
+- 总共约 14-17 条内容
