@@ -13,17 +13,35 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 - "AI热点"
 - "每天AI热点"
 
+## 数据来源
+
+### 1. X (Twitter) - 通过 Grok API
+- 获取 X 上 AI 相关热门推文
+- 从关注列表获取博主最近发的 AI 相关推文
+- 使用 x_fetcher.py 脚本
+
+### 2. WebSearch 搜索（并行）
+```
+# 模型厂商动态
+Anthropic Claude OR OpenAI GPT update 2026
+
+# 新产品/创业公司
+Product Hunt AI tools launch 2026
+
+# 社区讨论
+Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
+
+# 研究动态
+AI research DeepMind OR Meta AI 2026
+```
+
 ## 执行流程
 
 ### 第一步：获取 X 内容
+使用 x_fetcher.py 调用 Grok API 获取：
+- X AI 热门推文
 
-使用 Grok API（通过 x_fetcher.py）：
-- 获取 X 上 AI 相关热门推文
-- 从关注列表获取博主最近发的AI相关推文（必须是具体推文链接）
-
-### 第二步：WebSearch 补充
-
-使用 WebSearch 搜索：
+### 第二步：并行 WebSearch 搜索
 - 模型厂商动态
 - 新产品/创业公司
 - 社区讨论
@@ -37,8 +55,7 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 ---
 
 ### 🔥 X AI 热门
-从X获取的AI相关热门推文
-- 每条包含：推文摘要 + 推文链接 + 互动数据
+从Grok获取的X热门推文，必须有x.com链接
 
 ### 🏢 模型厂商动态
 ...
@@ -55,14 +72,13 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 输出要求
 
-| 分类 | 内容 |
+| 分类 | 数量 |
 |------|------|
-| X AI 热门 | 从Grok获取的热门推文，必须有x.com链接 |
-| 模型厂商动态 | 3条，有链接 |
-| 新产品 | 3条，有链接 |
-| 研究动态 | 2条，有链接 |
-| 社区热议 | 3条，有链接 |
+| X AI 热门 | 3条，必须有x.com链接 |
+| 模型厂商动态 | 3条 |
+| 新产品 | 3条 |
+| 研究动态 | 2条 |
+| 社区热议 | 3条 |
 
 - 每条必须有原文链接（完整URL）
 - 必须用中文
-- X热门必须来自x.com
