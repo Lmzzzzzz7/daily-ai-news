@@ -13,84 +13,63 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 - "AI热点"
 - "每天AI热点"
 
-## 数据来源
+## 执行流程（严格按框架执行）
 
-### 1. X (Twitter) - 通过 Grok API
+### 第一步：获取 X (Twitter) 内容
 
-使用 Grok 模型（xAI）获取 X 热门内容：
-- 热门 AI 话题
-- 关注的 AI 博主近期推文
-- 账号列表见 `data/twitter_accounts.json`
+使用 Grok API（通过 x_fetcher.py）获取：
+1. **X 热门 AI 话题** - 5个话题
+2. **关注博主推文** - 从 twitter_accounts.json 列表获取
 
-### 2. WebSearch 搜索
+### 第二步：WebSearch 补充
 
 使用 WebSearch 搜索：
-```
-# 新产品/创业公司
-Product Hunt AI tools launch 2026
+- 模型厂商动态
+- 新产品/创业公司
+- 社区讨论
+- 研究动态
 
-# 模型厂商动态
-Anthropic Claude OR OpenAI GPT update 2026
-
-# 社区讨论
-Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
-```
-
-## 执行流程
-
-### 1. 获取 X 内容
-
-调用 `scripts/x_fetcher.py`：
-```bash
-python scripts/x_fetcher.py $GROK_API_KEY
-```
-
-### 2. 并行搜索热点
-
-使用 WebSearch 搜索各方向热点。
-
-### 3. 整理输出格式
+### 第三步：整理输出（严格按格式）
 
 ```markdown
 ## 今日AI热点 - MMDD
 
 ---
 
-### 🔥 X 热门
-[从 Grok 获取的热门话题]
+### 🔥 X 热门 AI（5条）
+1. [话题标题]
+   - 简述：xxx
+   - 热度：xxx
 
-### 🐦 博主精选
-[@username 的推文摘要]
+### 🐦 博主精选（3条）
+1. [@username]
+   - 内容：xxx
+   - 链接：xxx
 
-### 🏢 模型厂商动态
+### 🏢 模型厂商动态（3条）
 ...
 
-### 🚀 新产品
+### 🚀 新产品/创业公司（3条）
 ...
 
-### 🔬 研究动态
+### 🔬 AI研究/学术（2条）
 ...
 
-### 💬 社区热议
+### 💬 社区热议（3条）
 ...
 ```
 
-## 配置
+## 输出要求（必须遵守）
 
-### 环境变量
+| 分类 | 数量 | 内容要求 |
+|------|------|----------|
+| X 热门 AI | 5条 | 必须与AI相关，有话题/热度 |
+| 博主精选 | 3条 | 从关注列表获取，附链接 |
+| 模型厂商动态 | 3条 | Anthropic/OpenAI/Google等 |
+| 新产品 | 3条 | Product Hunt等，含热度 |
+| 研究动态 | 2条 | 论文/博客，含链接 |
+| 社区热议 | 3条 | Reddit/HN，含热度数据 |
 
-```bash
-# Grok API Key（用于获取 X 内容）
-export GROK_API_KEY="your-grok-api-key"
-```
-
-### 账号列表
-
-编辑 `data/twitter_accounts.json` 添加更多 X 博主。
-
-## 输出要求
-
-- 每条热点必须有原文链接
-- 包含热度数据
-- 简洁明了
-- 优先时效性强、有实操价值的内容
+- 每条必须有原文链接（完整URL）
+- 必须用中文
+- 总共约 19 条内容
