@@ -15,17 +15,20 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 1. X (Twitter) - 通过 Grok API
+### 1. X (Twitter) - 通过 x_fetcher.py
 
-**X AI 热门筛选流程：**
-1. 从 `data/twitter_accounts.json` 读取关注列表
-2. 用 Grok 搜索每个博主的最新 AI 相关推文（3-5条/博主）
-3. 用 Grok 获取每条推文的**正文**
-4. 用 Grok 总结每条推文的**要点**（1句话）
-5. 用 MiniMax 对所有要点进行**质量排序**：
+使用 x_fetcher.py 脚本调用 Grok API：
+- **必须使用 `get_ai_posts_from_list()` 函数**获取关注列表推文
+- 从 `data/twitter_accounts.json` 读取关注列表
+
+**X AI 热门筛选流程（在 x_fetcher.py 中实现）：**
+1. 调用 `get_ai_posts_from_list()` 获取所有博主的推文
+2. 用 Grok 获取每条推文的**正文**
+3. 用 Grok 总结每条推文的**要点**（1句话）
+4. 用 MiniMax 对所有要点进行**质量排序**：
    - ✅ 优质：含具体产品/技术/数据/行业动态
    - ❌ 低质：纯情绪/ meme/无关内容
-6. 取**质量最高的前3条**展示
+5. 取**质量最高的前3条**展示
 
 ### 2. WebSearch 搜索（并行）
 
@@ -52,22 +55,22 @@ AI research DeepMind OR Meta AI 2026
 
 ### 🔥 X AI 热门
 
-1. **[要点质量排序第1的推文要点]**
+1. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 正文：用 Grok 获取的推文正文摘要
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
-2. **[要点质量排序第2的推文要点]**
+2. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 正文：用 Grok 获取的推文正文摘要
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
-3. **[要点质量排序第3的推文要点]**
+3. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 正文：用 Grok 获取的推文正文摘要
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
 ---
@@ -141,7 +144,7 @@ AI research DeepMind OR Meta AI 2026
 
 ## 输出要求
 
-- **X AI 热门**：来自关注列表，用 Grok 获取正文 + 要点，MiniMax 质量排序，取前三
+- **X AI 热门**：必须来自关注列表，用 get_ai_posts_from_list() 获取，按要点质量排序取前三
 - **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
 - 按5个分类整理：X热门、厂商动态、新产品、研究、社区
 - 必须用中文
