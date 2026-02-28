@@ -49,16 +49,19 @@ AI research DeepMind OR Meta AI 2026
 1. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
 2. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
 3. **[推文摘要]**
    - 作者：@用户名
    - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
 ---
