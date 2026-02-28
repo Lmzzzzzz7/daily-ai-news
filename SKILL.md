@@ -18,8 +18,8 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 ### 1. X (Twitter) - 通过 Grok API
 
 使用 x_fetcher.py 脚本调用 Grok API：
-- 获取 X 上 AI 相关热门推文
-- 从关注列表获取博主最近发的 AI 相关推文
+- **【重要】X AI 热门应优先从 `data/twitter_accounts.json` 关注列表获取**，使用 `get_ai_posts_from_list()` 函数获取博主最近发的 AI 相关推文
+- 不建议使用全网热门搜索
 
 ### 2. WebSearch 搜索（并行）
 
@@ -132,7 +132,7 @@ AI research DeepMind OR Meta AI 2026
 
 ## 输出要求
 
-- **X AI 热门**：必须来自 x.com（具体推文链接），有作者和热度数据
+- **X AI 热门**：必须来自关注列表博主（`twitter_accounts.json`）在 x.com 发的 AI 相关推文，有作者和热度数据
 - **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
 - 按5个分类整理：X热门、厂商动态、新产品、研究、社区
 - 必须用中文
