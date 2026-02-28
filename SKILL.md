@@ -18,7 +18,7 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 ### 1. X (Twitter) - 通过 x_fetcher.py
 
 使用 x_fetcher.py 脚本：
-- 调用 `get_ai_posts_from_list()` 获取关注列表推文
+- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
 - 用 Grok 获取每条推文正文
 - 用 MiniMax 总结要点并质量排序
 
