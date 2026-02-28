@@ -1,0 +1,11 @@
+# 隐私文件
+.env
+.env.local
+credentials.json
+
+# 输出文件
+output.md
+pending_send.md
+
+# 日志
+*.log
