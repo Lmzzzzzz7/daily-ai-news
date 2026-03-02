@@ -15,15 +15,15 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-> **使用 Tavily API 进行搜索**
-
 
 ### 1. X (Twitter)
 
 **必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
 **禁止用 Grok web_search 代替！**
 
-### 2. WebSearch 搜索（Tavily）（并行）
+### 2. WebSearch 搜索
+
+使用 Tavily API 进行搜索（并行）
 
 **禁止用 Grok 的 web_search 功能！**
 
