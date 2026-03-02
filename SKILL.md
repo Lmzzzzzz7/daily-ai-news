@@ -5,24 +5,23 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 # Daily AI News - 每日AI热点
 
-## 触发
-用户说"今日AI热点" → 执行采集 → 发送到飞书
+## 触发方式
 
----
+用户说以下任一指令时触发：
+- "今日AI热点"
+- "每日AI新闻"
+- "AI热点"
+- "每天AI热点"
 
-## 流程（必须严格按顺序执行！）
+## 数据来源
 
-### X 热门（必须用脚本！）
-- **先进入目录**：`cd scripts/`
-- **必须调用** `python3 x_fetcher.py` 获取 X 账号推文
-- 用 Grok 中转获取推文正文
-- 用 MiniMax 总结要点并排序
-- **禁止用 WebSearch 代替！**
-- 每条必须有：作者、原文链接、要点、热度
+### 1. X (Twitter) - 通过 x_fetcher.py
 
-### WebSearch 并行搜索
-- **每条必须有**：标题、作者/来源、原文链接、要点
-- 并行搜索以下内容：
+使用 x_fetcher.py 脚本：
+- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
+
+### 2. WebSearch 搜索（并行）
+
 ```
 # 1. AI博主实践分享
 Claude Code OR Cursor tips tricks workflow 2026
@@ -43,9 +42,7 @@ Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
 AI research DeepMind OR Meta AI 2026
 ```
 
----
-
-## 输出格式（严格按模板！）
+## 输出格式
 
 ```markdown
 ## 今日AI热点 - MMDD
@@ -128,22 +125,6 @@ AI research DeepMind OR Meta AI 2026
 
 ---
 
-### 🤖 AI Agent工作流
-
-1. **[标题]**
-   - 原文：[链接](https://...)
-   - 要点：xxx
-
-2. **[标题]**
-   - 原文：[链接](https://...)
-   - 要点：xxx
-
-3. **[标题]**
-   - 原文：[链接](https://...)
-   - 要点：xxx
-
----
-
 ### 🔬 AI研究/学术
 
 1. **[论文/博客标题]**
@@ -180,3 +161,13 @@ AI research DeepMind OR Meta AI 2026
    - 原文：[链接](https://...)
    - 热度：⬆️ xxx | 💬 xxx
 ```
+
+## 输出要求
+
+- **AI博主实践分享**：来自WebSearch，优先实操类教程、工作流分享
+- **X AI 热门**：来自关注列表推文，Grok 获取正文，MiniMax 总结要点 + 质量排序，取前三
+- **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
+- 按6个分类整理：博主分享、X热门、厂商动态、新产品、研究、社区
+- 优先有实操价值的内容
+- 必须用中文
+- 总共约 17-20 条内容
