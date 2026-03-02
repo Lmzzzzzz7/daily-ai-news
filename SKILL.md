@@ -15,28 +15,16 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 2. WebSearch 搜索（并行）
+### 2. Tavily 搜索（并行）
 
-**禁止用 Grok 的 web_search 功能！**
-
+使用 Tavily API 搜索：
 ```
-# 1. AI博主实践分享
-Claude Code OR Cursor tips tricks workflow 2026
-
-# 2. 创业公司/新产品
-Product Hunt AI tools launch 2026
-
-# 3. 模型厂商动态
-Anthropic Claude OR OpenAI ChatGPT update 2026
-
-# 4. AI Agent工作流
-AI agent automation n8n workflow 2026
-
-# 5. 社区讨论
-Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
-
-# 6. 研究动态
-AI research DeepMind OR Meta AI 2026
+node skills/tavily-search/scripts/search.mjs "Claude Code Cursor 教程"
+node skills/tavily-search/scripts/search.mjs "Product Hunt AI tools"
+node skills/tavily-search/scripts/search.mjs "Anthropic OpenAI 更新"
+node skills/tavily-search/scripts/search.mjs "AI agent workflow n8n"
+node skills/tavily-search/scripts/search.mjs "Reddit Hacker News AI"
+node skills/tavily-search/scripts/search.mjs "DeepMind AI research"
 ```
 
 ## 输出格式
