@@ -13,7 +13,8 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 ## 流程（必须严格按顺序执行！）
 
 ### X 热门（必须用脚本！）
-- **必须调用** `scripts/x_fetcher.py` 获取 X 账号推文
+- **先进入目录**：`cd scripts/`
+- **必须调用** `python3 x_fetcher.py` 获取 X 账号推文
 - 用 Grok 中转获取推文正文
 - 用 MiniMax 总结要点并排序
 - **禁止用 WebSearch 代替！**
