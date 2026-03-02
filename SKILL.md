@@ -227,9 +227,14 @@ AI research DeepMind OR Meta AI 2026
 3. 用 Grok 搜索验证热度，筛选出最热的 3 条
 4. 整理到"🔥 X AI 热门"分类
 
-### 第二步：WebSearch 并行搜索（6个类别）
+### 第二步：WebSearch 并行搜索（6个类别 + X热门）
 
-并行搜索以下内容，整理到对应分类：
+**X 热门获取（必须！）：**
+1. 读取 `data/twitter_accounts.json` 获取关注账号列表
+2. 对每个账号用 Grok 搜索验证热度，筛选最热的 3 条
+3. 如果 Grok 超时，用 WebSearch 搜索 "X AI 热门" 作为补充
+
+**6 个 WebSearch 类别**：
 1. AI博主实践分享
 2. 创业公司/新产品
 3. 模型厂商动态
