@@ -15,29 +15,64 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 1. X (Twitter) 热门
+> **使用 Tavily API 进行搜索**
 
-使用 Tavily 搜索：
-```
-node skills/tavily-search/scripts/search.mjs "X Twitter AI trending" -n 3
-```
 
-### 2. Tavily 搜索（并行）
+### 1. X (Twitter)
 
-使用 Tavily API 搜索：
+**必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
+**禁止用 Grok web_search 代替！**
+
+### 2. WebSearch 搜索（并行）
+
+**禁止用 Grok 的 web_search 功能！**
+
 ```
-node skills/tavily-search/scripts/search.mjs "Claude Code Cursor 教程"
-node skills/tavily-search/scripts/search.mjs "Product Hunt AI tools"
-node skills/tavily-search/scripts/search.mjs "Anthropic OpenAI 更新"
-node skills/tavily-search/scripts/search.mjs "AI agent workflow n8n"
-node skills/tavily-search/scripts/search.mjs "Reddit Hacker News AI"
-node skills/tavily-search/scripts/search.mjs "DeepMind AI research"
+# 1. AI博主实践分享
+Claude Code OR Cursor tips tricks workflow 2026
+
+# 2. 创业公司/新产品
+Product Hunt AI tools launch 2026
+
+# 3. 模型厂商动态
+Anthropic Claude OR OpenAI ChatGPT update 2026
+
+# 4. AI Agent工作流
+AI agent automation n8n workflow 2026
+
+# 5. 社区讨论
+Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
+
+# 6. 研究动态
+AI research DeepMind OR Meta AI 2026
 ```
 
 ## 输出格式
 
 ```markdown
 ## 今日AI热点 - MMDD
+
+---
+
+### 🔥 X AI 热门
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
 
 ---
 
