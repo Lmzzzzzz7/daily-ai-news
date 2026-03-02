@@ -17,8 +17,11 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 - 调用 `get_ai_posts_from_list()` 获取关注列表推文
 - 用 Grok 获取推文正文
 - 用 MiniMax 总结要点并质量排序
+- **每条必须有**：作者、原文链接、要点、热度
 
 ### WebSearch 并行搜索
+- **每条必须有**：标题、作者/来源、原文链接、要点
+- 并行搜索以下内容：
 ```
 # 1. AI博主实践分享
 Claude Code OR Cursor tips tricks workflow 2026
@@ -173,10 +176,3 @@ AI research DeepMind OR Meta AI 2026
 
 3. **[讨论标题]**
    - 来源：xxx
-   - 原文：[链接](https://...)
-   - 热度：⬆️ xxx | 💬 xxx
-```
-
-## 规则
-- ❌ 禁止：开场白、总结、过渡句
-- ✅ 必须：7 分类 × 3 条，每条有链接
