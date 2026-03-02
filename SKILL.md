@@ -15,25 +15,32 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 1. X (Twitter) - 通过 Grok API
+### 1. X (Twitter) - 通过 x_fetcher.py
 
-使用 x_fetcher.py 脚本调用 Grok API：
-- **【重要】X AI 热门应优先从 `data/twitter_accounts.json` 关注列表获取**，使用 `get_ai_posts_from_list()` 函数获取博主最近发的 AI 相关推文
-- 不建议使用全网热门搜索
+使用 x_fetcher.py 脚本：
+- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
+- 用 Grok 获取每条推文正文
+- 用 MiniMax 总结要点并质量排序
 
 ### 2. WebSearch 搜索（并行）
 
 ```
-# 模型厂商动态
-Anthropic Claude OR OpenAI GPT update 2026
+# 1. AI博主实践分享
+Claude Code OR Cursor tips tricks workflow 2026
 
-# 新产品/创业公司
+# 2. 创业公司/新产品
 Product Hunt AI tools launch 2026
 
-# 社区讨论
+# 3. 模型厂商动态
+Anthropic Claude OR OpenAI ChatGPT update 2026
+
+# 4. AI Agent工作流
+AI agent automation n8n workflow 2026
+
+# 5. 社区讨论
 Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
 
-# 研究动态
+# 6. 研究动态
 AI research DeepMind OR Meta AI 2026
 ```
 
@@ -41,6 +48,25 @@ AI research DeepMind OR Meta AI 2026
 
 ```markdown
 ## 今日AI热点 - MMDD
+
+---
+
+### 🧑‍💻 AI博主实践分享
+
+1. **[内容摘要]**
+   - 作者：@用户名 / 博主名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
+
+2. **[内容摘要]**
+   - 作者：@用户名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
+
+3. **[内容摘要]**
+   - 作者：@用户名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
 
 ---
 
@@ -66,6 +92,22 @@ AI research DeepMind OR Meta AI 2026
 
 ---
 
+### 🚀 创业公司/新产品
+
+1. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+2. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+3. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+---
+
 ### 🏢 模型厂商动态
 
 1. **[更新内容]**
@@ -85,22 +127,6 @@ AI research DeepMind OR Meta AI 2026
 
 ---
 
-### 🚀 创业公司/新产品
-
-1. **[产品名]** - 一句话描述
-   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
-   - 热度：⬆️ N upvotes
-
-2. **[产品名]** - 一句话描述
-   - 原文：[链接](https://...)
-   - 热度：⬆️ N upvotes
-
-3. **[产品名]** - 一句话描述
-   - 原文：[链接](https://...)
-   - 热度：⬆️ N upvotes
-
----
-
 ### 🔬 AI研究/学术
 
 1. **[论文/博客标题]**
@@ -109,6 +135,11 @@ AI research DeepMind OR Meta AI 2026
    - 要点：核心发现
 
 2. **[论文/博客标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+3. **[论文/博客标题]**
    - 来源：xxx
    - 原文：[链接](https://...)
    - 要点：xxx
@@ -135,8 +166,10 @@ AI research DeepMind OR Meta AI 2026
 
 ## 输出要求
 
-- **X AI 热门**：必须来自关注列表博主（`twitter_accounts.json`）在 x.com 发的 AI 相关推文，有作者、正文要点和热度数据
+- **AI博主实践分享**：来自WebSearch，优先实操类教程、工作流分享
+- **X AI 热门**：来自关注列表推文，Grok 获取正文，MiniMax 总结要点 + 质量排序，取前三
 - **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
-- 按5个分类整理：X热门、厂商动态、新产品、研究、社区
+- 按6个分类整理：博主分享、X热门、厂商动态、新产品、研究、社区
+- 优先有实操价值的内容
 - 必须用中文
-- 总共约 14-17 条内容
+- 总共约 17-20 条内容
