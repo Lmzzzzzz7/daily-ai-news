@@ -15,6 +15,13 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
+### 1. X (Twitter) 热门
+
+使用 Tavily 搜索：
+```
+node skills/tavily-search/scripts/search.mjs "X Twitter AI trending" -n 3
+```
+
 ### 2. Tavily 搜索（并行）
 
 使用 Tavily API 搜索：
