@@ -15,12 +15,14 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 1. X (Twitter) - 通过 x_fetcher.py
+### 1. X (Twitter)
 
-使用 x_fetcher.py 脚本：
-- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
+**必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
+**禁止用 Grok web_search 代替！**
 
 ### 2. WebSearch 搜索（并行）
+
+**禁止用 Grok 的 web_search 功能！**
 
 ```
 # 1. AI博主实践分享
