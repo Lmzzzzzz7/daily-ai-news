@@ -10,39 +10,6 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ---
 
-## 数据来源
-
-### 1. X (Twitter) - 通过 x_fetcher.py
-
-使用 x_fetcher.py 脚本：
-- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
-- 用 Grok 获取每条推文正文
-- 用 MiniMax 总结要点并质量排序
-
-### 2. WebSearch 搜索（并行）
-
-```
-# 1. AI博主实践分享
-Claude Code OR Cursor tips tricks workflow 2026
-
-# 2. 创业公司/新产品
-Product Hunt AI tools launch 2026
-
-# 3. 模型厂商动态
-Anthropic Claude OR OpenAI ChatGPT update 2026
-
-# 4. AI Agent工作流
-AI agent automation n8n workflow 2026
-
-# 5. 社区讨论
-Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
-
-# 6. 研究动态
-AI research DeepMind OR Meta AI 2026
-```
-
----
-
 ## 流程
 
 ### X 热门
