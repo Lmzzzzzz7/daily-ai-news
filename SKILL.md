@@ -58,17 +58,137 @@ AI research DeepMind OR Meta AI 2026
 ## 输出格式（严格按模板！）
 
 ```markdown
-## 今日AI热点 - 0302
+## 今日AI热点 - MMDD
+
+---
 
 ### 🧑‍💻 AI博主实践分享
-1. **标题** - 原文：https://... - 要点：一句话
+
+1. **[内容摘要]**
+   - 作者：@用户名 / 博主名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
+
+2. **[内容摘要]**
+   - 作者：@用户名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
+
+3. **[内容摘要]**
+   - 作者：@用户名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
+
+---
 
 ### 🔥 X AI 热门
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+---
+
 ### 🚀 创业公司/新产品
+
+1. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+2. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+3. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
+
+---
+
 ### 🏢 模型厂商动态
+
+1. **[更新内容]**
+   - 厂商：Anthropic / OpenAI / Google
+   - 原文：[官方博客](https://具体URL)
+   - 要点：关键变化
+
+2. **[更新内容]**
+   - 厂商：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+3. **[更新内容]**
+   - 厂商：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+---
+
 ### 🤖 AI Agent工作流
+
+1. **[标题]**
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+2. **[标题]**
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+3. **[标题]**
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+---
+
 ### 🔬 AI研究/学术
+
+1. **[论文/博客标题]**
+   - 来源：DeepMind / Meta AI / arXiv
+   - 原文：[链接](https://具体URL)
+   - 要点：核心发现
+
+2. **[论文/博客标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+3. **[论文/博客标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+
+---
+
 ### 💬 社区热议
+
+1. **[讨论标题]**
+   - 来源：r/ClaudeAI / Hacker News
+   - 原文：[帖子链接](https://具体URL)
+   - 热度：⬆️ upvotes | 💬 comments
+
+2. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
+
+3. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
 ```
 
 ## 规则
