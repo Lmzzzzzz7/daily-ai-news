@@ -15,11 +15,6 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ## 数据来源
 
-### 1. X (Twitter)
-
-**必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
-**禁止用 Grok web_search 代替！**
-
 ### 2. WebSearch 搜索（并行）
 
 **禁止用 Grok 的 web_search 功能！**
@@ -48,28 +43,6 @@ AI research DeepMind OR Meta AI 2026
 
 ```markdown
 ## 今日AI热点 - MMDD
-
----
-
-### 🔥 X AI 热门
-
-1. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-2. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-3. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
 
 ---
 
