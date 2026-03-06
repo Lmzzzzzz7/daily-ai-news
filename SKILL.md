@@ -30,9 +30,6 @@ cd skills/daily-ai-news/scripts && python3 x_fetcher.py
 cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 ```
 
-### 步骤4：汇报结果
-完成后汇报完成状态和热点摘要。
-
 ## 数据来源
 
 ### 1. X (Twitter)
