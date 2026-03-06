@@ -49,9 +49,6 @@ AI research DeepMind OR Meta AI 2026
 ## 输出格式
 
 ```markdown
-## 输出格式
-
-```markdown
 ## 今日AI热点 - MMDD
 
 ---
