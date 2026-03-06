@@ -9,10 +9,24 @@ import re
 import sys
 import urllib.request
 import urllib.error
+import os
 from typing import List, Dict, Any
 
-# Webhook URL (从环境变量读取)
-import os
+# 读取 .env 文件
+def load_env():
+    """从 .env 文件加载环境变量"""
+    env_file = os.path.join(os.path.dirname(__file__), '..', '.env')
+    if os.path.exists(env_file):
+        with open(env_file, 'r') as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith('#') and '=' in line:
+                    key, value = line.split('=', 1)
+                    os.environ.setdefault(key, value)
+
+load_env()
+
+# Webhook URL (从环境变量或 .env 读取)
 WEBHOOK_URL = os.environ.get("FEISHU_WEBHOOK_URL", "")
 
 
