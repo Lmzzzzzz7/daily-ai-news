@@ -215,6 +215,16 @@ AI research DeepMind OR Meta AI 2026
    - 来源：xxx
    - 原文：[链接](https://...)
    - 热度：⬆️ xxx | 💬 xxx
+
+4. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[帖子链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
+
+5. **[讨论标题]**
+   - 来源：xxx
+   - 原文：[帖子链接](https://...)
+   - 热度：⬆️ xxx | 💬 xxx
 ```
 
 ## 输出要求
