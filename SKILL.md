@@ -19,15 +19,15 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 ### 步骤1：获取X推文数据
 ```bash
-cd /root/.openclaw/workspace/skills/daily-ai-news/scripts && python3 x_fetcher.py
+cd skills/daily-ai-news/scripts && python3 x_fetcher.py
 ```
 
 ### 步骤2：生成完整日报
-用 tavily 搜索 AI 热点，按照 SKILL.md 中的输出格式生成 7 个分类每个 5 条的内容（共 35 条），保存到 `/root/.openclaw/workspace/daily_news.md`
+用 tavily 搜索 AI 热点，按照 SKILL.md 中的输出格式生成 7 个分类每个 5 条的内容（共 35 条），保存到 `daily_news.md`
 
-### 步骤3：发送到飞书群
+### 步骤3：发送
 ```bash
-cd /root/.openclaw/workspace/skills/daily-ai-news/scripts && python3 feishu_sender.py /root/.openclaw/workspace/daily_news.md
+cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 ```
 
 ### 步骤4：汇报结果
