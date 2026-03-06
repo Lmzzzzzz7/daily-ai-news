@@ -199,6 +199,42 @@ AI research DeepMind OR Meta AI 2026
    - 要点：xxx
 
 
+
+
+---
+
+### 🔥 Reddit AI 热门
+
+1. **[帖子摘要]**
+   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
+   - 原文：[帖子链接](https://reddit.com/...))
+   - 要点：用一句话总结帖子核心内容
+   - 热度：⬆️ upvotes | 💬 comments
+
+2. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+3. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+4. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+5. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
 ### 💬 社区热议
 
 1. **[讨论标题]**
@@ -231,5 +267,5 @@ AI research DeepMind OR Meta AI 2026
 
 **必须按照输出格式和数据来源要求执行！**
 
-- 6 个分类，每分类 5 条，共 30 条
+- 7 个分类，每分类 5 条，共 35 条
 - 每条必须有：标题、原文链接、要点
