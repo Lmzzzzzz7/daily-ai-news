@@ -69,6 +69,10 @@ AI research DeepMind OR Meta AI 2026
    - 热度：⬆️ N likes | 🔄 N reposts
 
 3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
 
 4.  **[推文摘要]**
    - 作者：@用户名
@@ -97,6 +101,9 @@ AI research DeepMind OR Meta AI 2026
    - 要点：一句话总结
 
 3. **[内容摘要]**
+   - 作者：@用户名 / 博主名
+   - 原文：[文章标题](https://具体URL)
+   - 要点：一句话总结
 
 4.  **[内容摘要]**
    - 作者：@用户名
@@ -121,6 +128,8 @@ AI research DeepMind OR Meta AI 2026
    - 热度：⬆️ N upvotes
 
 3. **[产品名]** - 一句话描述
+   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
+   - 热度：⬆️ N upvotes
 
 4.  **[产品名]** - 一句话描述
    - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
@@ -145,6 +154,9 @@ AI research DeepMind OR Meta AI 2026
    - 要点：xxx
 
 3. **[更新内容]**
+   - 厂商：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
 
 4.  **[更新内容]**
    - 厂商：xxx
@@ -171,6 +183,9 @@ AI research DeepMind OR Meta AI 2026
    - 要点：xxx
 
 3. **[论文/博客标题]**
+   - 来源：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
 
 4.  **[论文/博客标题]**
    - 来源：xxx
@@ -206,5 +221,5 @@ AI research DeepMind OR Meta AI 2026
 
 **必须按照输出格式和数据来源要求执行！**
 
-- 7 个分类，每分类 5 条，共 35 条
+- 6 个分类，每分类 5 条，共 30 条
 - 每条必须有：标题、原文链接、要点
