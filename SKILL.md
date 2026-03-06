@@ -54,6 +54,7 @@ AI research DeepMind OR Meta AI 2026
 
 ---
 
+---
 ### 🔥 X AI 热门
 
 1. **[推文摘要]**
@@ -88,6 +89,41 @@ AI research DeepMind OR Meta AI 2026
    - 热度：⬆️ N likes | 🔄 N reposts
 
 
+---
+
+---
+### 🔥 Reddit AI 热门
+
+1. **[帖子摘要]**
+   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
+   - 原文：[帖子链接](https://reddit.com/...))
+   - 要点：用一句话总结帖子核心内容
+   - 热度：⬆️ upvotes | 💬 comments
+
+2. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+3. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+4. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+5. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
 ### 🧑‍💻 AI博主实践分享
 
 1. **[内容摘要]**
@@ -117,6 +153,7 @@ AI research DeepMind OR Meta AI 2026
    - 要点：一句话总结
 
 
+---
 ### 🚀 创业公司/新产品
 
 1. **[产品名]** - 一句话描述
@@ -141,6 +178,7 @@ AI research DeepMind OR Meta AI 2026
    - 热度：⬆️ N upvotes
 
 
+---
 ### 🏢 模型厂商动态
 
 1. **[更新内容]**
@@ -170,6 +208,7 @@ AI research DeepMind OR Meta AI 2026
    - 要点：xxx
 
 
+---
 ### 🔬 AI研究/学术
 
 1. **[论文/博客标题]**
@@ -203,38 +242,7 @@ AI research DeepMind OR Meta AI 2026
 
 ---
 
-### 🔥 Reddit AI 热门
-
-1. **[帖子摘要]**
-   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
-   - 原文：[帖子链接](https://reddit.com/...))
-   - 要点：用一句话总结帖子核心内容
-   - 热度：⬆️ upvotes | 💬 comments
-
-2. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-3. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-4. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-5. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
+---
 ### 💬 社区热议
 
 1. **[讨论标题]**
