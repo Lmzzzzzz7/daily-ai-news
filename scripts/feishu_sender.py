@@ -11,8 +11,9 @@ import urllib.request
 import urllib.error
 from typing import List, Dict, Any
 
-# Webhook URL
-WEBHOOK_URL = "https://open.feishu.cn/open-apis/bot/v2/hook/eef44fdc-e763-498e-a565-0842faaccc63"
+# Webhook URL (从环境变量读取)
+import os
+WEBHOOK_URL = os.environ.get("FEISHU_WEBHOOK_URL", "")
 
 
 def build_feishu_interactive(markdown: str) -> Dict[str, Any]:
