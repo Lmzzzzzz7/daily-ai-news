@@ -44,8 +44,6 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 使用 Tavily API 进行搜索，**所有搜索查询必须添加时间限制：within last 3 days**
 
-**禁止用 Grok 的 web_search 功能！**
-
 ```
 # 1. AI博主实践分享 (Tavily)
 Claude Code OR Cursor tips tricks workflow 2026 within:last:3d
