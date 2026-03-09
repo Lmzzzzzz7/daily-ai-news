@@ -63,7 +63,7 @@ AI research DeepMind OR Meta AI breakthrough 2026
 site:reddit.com r/ClaudeAI OR r/LocalLLaMA OR r/ChatGPT 2026
 
 # 7. 社区热议 (Tavily)
-site:news.ycombinator.com AI OR technology 2026
+Hacker News AI OR Reddit AI discussion 2026
 ```
 
 **重要提醒：**
