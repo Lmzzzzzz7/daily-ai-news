@@ -410,10 +410,24 @@ def main():
                     "error": str(e)
                 }
         
+        # 保存到 JSON 文件
+        output_file = os.path.join(os.path.dirname(__file__), "..", "data", "x_tweets.json")
+        os.makedirs(os.path.dirname(output_file), exist_ok=True)
+        with open(output_file, "w", encoding="utf-8") as f:
+            json.dump(results, f, ensure_ascii=False, indent=2)
+        print(f"已保存到 {output_file}")
+        
         print(json.dumps(results, ensure_ascii=False, indent=2))
     else:
         # 获取推文 (旧逻辑)
         result = get_ai_posts_from_list(accounts, days=DAYS)
+        
+        # 保存到 JSON 文件
+        output_file = os.path.join(os.path.dirname(__file__), "..", "data", "x_tweets.json")
+        os.makedirs(os.path.dirname(output_file), exist_ok=True)
+        with open(output_file, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+        
         print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
