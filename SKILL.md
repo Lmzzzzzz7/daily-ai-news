@@ -32,39 +32,46 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 ## 数据来源
 
-### 1. X (Twitter)
+### 时间筛选：只采集最近 3 天的内容
+
+### 1. X (Twitter) - 仅用于 "X AI 热门" 分类
 
 **必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
-**禁止用 Grok web_search 代替！**
 
-### 2. WebSearch 搜索
+生成的文件 `data/x_tweets.json` 包含所有博主的最新推文，**仅用于 "X AI 热门" 分类**。
 
-使用 Tavily API 进行搜索（并行）
+### 2. WebSearch 搜索 - 用于其他 6 个分类
+
+使用 Tavily API 进行搜索，**所有搜索查询必须添加时间限制：within last 3 days**
 
 **禁止用 Grok 的 web_search 功能！**
 
 ```
-# 1. AI博主实践分享
-Claude Code OR Cursor tips tricks workflow 2026
+# 1. AI博主实践分享 (Tavily)
+Claude Code OR Cursor tips tricks workflow 2026 within:last:3d
 
-# 2. 创业公司/新产品
-Product Hunt AI tools launch 2026
+# 2. 创业公司/新产品 (Tavily)
+Product Hunt AI tools launch 2026 within:last:3d
 
-# 3. 模型厂商动态
-Anthropic Claude OR OpenAI ChatGPT update 2026
+# 3. 模型厂商动态 (Tavily)
+Anthropic Claude OR OpenAI ChatGPT update 2026 within:last:3d
 
-# 4. AI研究/学术
-AI research DeepMind OR Meta AI 2026
+# 4. AI研究/学术 (Tavily)
+AI research DeepMind OR Meta AI breakthrough 2026 within:last:3d
 
-# 5. X AI 热门
-AI OR artificial intelligence trending 2026
+# 5. X AI 热门 - 用 x_fetcher.py 结果，不要用 Tavily
 
-# 6. Reddit AI 热门
-Reddit ClaudeAI OR LocalLLaMA OR ChatGPT 2026
+# 6. Reddit AI 热门 (Tavily)
+Reddit ClaudeAI OR LocalLLaMA OR ChatGPT 2026 within:last:3d
 
-# 7. 社区热议
-Hacker News AI OR Reddit AI discussion 2026
+# 7. 社区热议 (Tavily)
+Hacker News AI OR Reddit AI discussion 2026 within:last:3d
 ```
+
+**重要提醒：**
+- "X AI 热门" 分类必须使用 x_fetcher.py 获取的数据，不要用 Tavily 搜索
+- 其他 6 个分类使用 Tavily 搜索结果
+- 所有 Tavily 搜索必须带时间筛选 `within:last:3d`
 
 ## 输出格式
 
