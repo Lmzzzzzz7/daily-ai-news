@@ -46,24 +46,24 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 ```
 # 1. AI博主实践分享 (Tavily)
-Claude Code OR Cursor tips tricks workflow 2026 within:last:3d
+Claude Code OR Cursor tips tricks workflow 2026
 
 # 2. 创业公司/新产品 (Tavily)
-Product Hunt AI tools launch 2026 within:last:3d
+Product Hunt AI tools launch 2026
 
 # 3. 模型厂商动态 (Tavily)
-Anthropic Claude OR OpenAI ChatGPT update 2026 within:last:3d
+Anthropic Claude OR OpenAI ChatGPT update 2026
 
 # 4. AI研究/学术 (Tavily)
-AI research DeepMind OR Meta AI breakthrough 2026 within:last:3d
+AI research DeepMind OR Meta AI breakthrough 2026
 
-# 5. X AI 热门 - 用 x_fetcher.py 结果，不要用 Tavily
+# 5. X AI 热门 - 用 x_fetcher.py 结果
 
 # 6. Reddit AI 热门 (Tavily)
-Reddit ClaudeAI OR LocalLLaMA OR ChatGPT 2026 within:last:3d
+Reddit ClaudeAI OR LocalLLaMA OR ChatGPT 2026
 
 # 7. 社区热议 (Tavily)
-Hacker News AI OR Reddit AI discussion 2026 within:last:3d
+Hacker News AI OR Reddit AI discussion 2026
 ```
 
 **重要提醒：**
