@@ -38,44 +38,53 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 **必须运行脚本**：`cd scripts/ && python3 x_fetcher.py`
 
-生成的文件 `data/x_tweets.json` 包含所有博主的最新推文，**仅用于 "X AI 热门" 分类**。
+生成的文件包含所有博主的最新推文，**仅用于 "X AI 热门" 分类**。
 
 ### 2. WebSearch 搜索 - 用于其他 6 个分类
 
 使用 Tavily API 进行搜索，**所有搜索结果必须只选最近 3 天的内容，旧内容一律丢弃**
 
-```
-# 1. AI博主实践分享 (Tavily)
-Claude Code OR Cursor tips tricks workflow 2026
-
-# 2. 创业公司/新产品 (Tavily)
-Product Hunt AI tools launch 2026
-
-# 3. 模型厂商动态 (Tavily)
-Anthropic Claude OR OpenAI ChatGPT update 2026
-
-# 4. AI研究/学术 (Tavily)
-AI research DeepMind OR Meta AI breakthrough 2026
-
-# 5. X AI 热门 - 用 x_fetcher.py 结果
-
-# 6. Reddit AI 热门 (Tavily)
-site:reddit.com
-
-# 7. 社区热议 (Tavily)
-Hacker News AI OR Reddit AI discussion 2026
-```
-
 **重要提醒：**
 - 所有分类只选最近 3 天发布的内容，超过 3 天的必须跳过
-- "X AI 热门" 分类必须使用 x_fetcher.py 获取的数据，不要用 Tavily 搜索
-- 其他 6 个分类使用 Tavily 搜索结果
-- 所有 Tavily 搜索必须带时间筛选 `within:last:3d`
 
 ## 输出格式
 
 ```markdown
 ## 今日AI热点 - MMDD
+
+---
+
+### 🔥 X AI 热门
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+4. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+5. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
 
 ---
 
@@ -190,41 +199,9 @@ Hacker News AI OR Reddit AI discussion 2026
 
 ---
 
-### 🔥 X AI 热门
-
-1. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-2. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-3. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-4. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-5. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
----
-
 ### 🔥 Reddit AI 热门
+
+**注意：链接必须是真实的 reddit.com 帖子链接，禁止伪造**
 
 1. **[帖子摘要]**
    - 社区：r/xxx
