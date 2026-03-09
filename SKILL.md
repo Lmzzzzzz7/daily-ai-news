@@ -44,6 +44,28 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 使用 Tavily API 进行搜索，**所有搜索结果必须只选最近 3 天的内容，旧内容一律丢弃**
 
+```
+# 1. AI博主实践分享 (Tavily)
+Claude Code OR Cursor tips tricks workflow 2026
+
+# 2. 创业公司/新产品 (Tavily)
+Product Hunt AI tools launch 2026
+
+# 3. 模型厂商动态 (Tavily)
+Anthropic Claude OR OpenAI ChatGPT update 2026
+
+# 4. AI研究/学术 (Tavily)
+AI research DeepMind OR Meta AI breakthrough 2026
+
+# 5. X AI 热门 - 用 x_fetcher.py 结果
+
+# 6. Reddit AI 热门 (Tavily)
+site:reddit.com
+
+# 7. 社区热议 (Tavily)
+Hacker News AI OR Reddit AI discussion 2026
+```
+
 **重要提醒：**
 - 所有分类只选最近 3 天发布的内容，超过 3 天的必须跳过
 
