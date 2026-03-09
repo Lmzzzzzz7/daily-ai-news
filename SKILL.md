@@ -60,7 +60,7 @@ AI research DeepMind OR Meta AI breakthrough 2026
 # 5. X AI 热门 - 用 x_fetcher.py 结果
 
 # 6. Reddit AI 热门 (Tavily)
-site:reddit.com AI OR artificial intelligence 2026
+site:reddit.com
 
 # 7. 社区热议 (Tavily)
 Hacker News AI OR Reddit AI discussion 2026
@@ -226,32 +226,32 @@ Hacker News AI OR Reddit AI discussion 2026
 ### 🔥 Reddit AI 热门
 
 1. **[帖子摘要]**
-   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
-   - 原文：[帖子链接](https://reddit.com/...))
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
    - 要点：用一句话总结帖子核心内容
    - 热度：⬆️ upvotes | 💬 comments
 
 2. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 3. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 4. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 5. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
