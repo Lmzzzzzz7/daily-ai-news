@@ -1,0 +1,1361 @@
+正在通过 TikHub API 获取 @DarioAmodei 的推文...
+正在通过 TikHub API 获取 @sama 的推文...
+正在通过 TikHub API 获取 @elonmusk 的推文...
+正在通过 TikHub API 获取 @ylecun 的推文...
+正在通过 TikHub API 获取 @JeffDean 的推文...
+正在通过 TikHub API 获取 @SimonWillison 的推文...
+正在通过 TikHub API 获取 @swyx 的推文...
+正在通过 TikHub API 获取 @hwchase17 的推文...
+正在通过 TikHub API 获取 @anthropic_ai 的推文...
+正在通过 TikHub API 获取 @MarcLou 的推文...
+正在通过 TikHub API 获取 @TheRundownAI 的推文...
+正在通过 TikHub API 获取 @ai_tldr 的推文...
+正在通过 TikHub API 获取 @AI_TechNews 的推文...
+正在通过 TikHub API 获取 @鱼总聊AI 的推文...
+{
+  "DarioAmodei": {
+    "category": "AI行业领袖",
+    "tweets": [
+      {
+        "id": "2029720168780169546",
+        "text": "RT @AnthropicAI: A statement from Anthropic CEO Dario Amodei: https://t.co/WnSFrwI9nI",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Fri Mar 06 00:46:13 +0000 2026",
+        "likes": 0,
+        "retweets": 520,
+        "replies": 0,
+        "url": "https://x.com/DarioAmodei/status/2029720168780169546"
+      },
+      {
+        "id": "2027152488659394660",
+        "text": "RT @AnthropicAI: A statement from Anthropic CEO, Dario Amodei, on our discussions with the Department of War.\n\nhttps://t.co/rM77LJejuk",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Thu Feb 26 22:43:10 +0000 2026",
+        "likes": 0,
+        "retweets": 9523,
+        "replies": 0,
+        "url": "https://x.com/DarioAmodei/status/2027152488659394660"
+      },
+      {
+        "id": "2015833046327402527",
+        "text": "The Adolescence of Technology: an essay on the risks posed by powerful AI to national security, economies and democracy—and how we can defend against them: https://t.co/0phIiJjrmz",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Mon Jan 26 17:03:45 +0000 2026",
+        "likes": 15216,
+        "retweets": 2670,
+        "replies": 784,
+        "url": "https://x.com/DarioAmodei/status/2015833046327402527"
+      },
+      {
+        "id": "2015833048785248440",
+        "text": "It's a companion to Machines of Loving Grace, an essay I wrote over a year ago, which focused on what powerful AI could achieve if we get it right: https://t.co/TDKfXIPw15",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Mon Jan 26 17:03:45 +0000 2026",
+        "likes": 2309,
+        "retweets": 210,
+        "replies": 105,
+        "url": "https://x.com/DarioAmodei/status/2015833048785248440"
+      },
+      {
+        "id": "2015833051205414955",
+        "text": "I've been working on this essay for a while, and it is mainly about AI and about the future. But given the horror we're seeing in Minnesota, its emphasis on the importance of preserving democratic values and rights at home is particularly relevant.",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Mon Jan 26 17:03:46 +0000 2026",
+        "likes": 6632,
+        "retweets": 414,
+        "replies": 272,
+        "url": "https://x.com/DarioAmodei/status/2015833051205414955"
+      },
+      {
+        "id": "1977010693460443151",
+        "text": "Today I met with PM @narendramodi to discuss Anthropic's expansion to India—where Claude Code use is up 5× since June. How India deploys AI across critical sectors like education, healthcare, and agriculture for over a billion people will be essential in shaping the future of AI. https://t.co/rt0baeqEeC",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Sat Oct 11 13:57:35 +0000 2025",
+        "likes": 9588,
+        "retweets": 837,
+        "replies": 426,
+        "url": "https://x.com/DarioAmodei/status/1977010693460443151"
+      },
+      {
+        "id": "1915515160607023391",
+        "text": "The Urgency of Interpretability: Why it's crucial that we understand how AI models work https://t.co/Mz8R23uxgy",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Thu Apr 24 21:16:17 +0000 2025",
+        "likes": 3540,
+        "retweets": 606,
+        "replies": 332,
+        "url": "https://x.com/DarioAmodei/status/1915515160607023391"
+      },
+      {
+        "id": "1884636410839535967",
+        "text": "My thoughts on China, export controls and two possible futures https://t.co/LZAANEcZJW",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Wed Jan 29 16:15:09 +0000 2025",
+        "likes": 6320,
+        "retweets": 1128,
+        "replies": 1247,
+        "url": "https://x.com/DarioAmodei/status/1884636410839535967"
+      },
+      {
+        "id": "1844830404064288934",
+        "text": "Machines of Loving Grace: my essay on how AI could transform the world for the better\n\nhttps://t.co/CFGd4Sbq86",
+        "username": "DarioAmodei",
+        "user_display_name": "Dario Amodei",
+        "created_at": "Fri Oct 11 20:00:18 +0000 2024",
+        "likes": 5365,
+        "retweets": 1191,
+        "replies": 0,
+        "url": "https://x.com/DarioAmodei/status/1844830404064288934"
+      }
+    ],
+    "count": 9
+  },
+  "sama": {
+    "category": "AI行业领袖",
+    "tweets": [
+      {
+        "id": "2029627696314208257",
+        "text": "We will be able to fix these three things!",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Thu Mar 05 18:38:46 +0000 2026",
+        "likes": 2971,
+        "retweets": 111,
+        "replies": 513,
+        "url": "https://x.com/sama/status/2029627696314208257"
+      },
+      {
+        "id": "2029623948980416681",
+        "text": "Forgot to mention /fast!\n\nI think people will like this.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Thu Mar 05 18:23:52 +0000 2026",
+        "likes": 2517,
+        "retweets": 120,
+        "replies": 548,
+        "url": "https://x.com/sama/status/2029623948980416681"
+      },
+      {
+        "id": "2029623747028885529",
+        "text": "RT @polynoamial: GPT-5.4 is a big step up in computer use and economically valuable tasks (e.g., GDPval). We see no wall, and expect AI cap…",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Thu Mar 05 18:23:04 +0000 2026",
+        "likes": 0,
+        "retweets": 252,
+        "replies": 0,
+        "url": "https://x.com/sama/status/2029623747028885529"
+      },
+      {
+        "id": "2029623487007183274",
+        "text": "Codex app on Windows!",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Thu Mar 05 18:22:02 +0000 2026",
+        "likes": 2224,
+        "retweets": 123,
+        "replies": 266,
+        "url": "https://x.com/sama/status/2029623487007183274"
+      },
+      {
+        "id": "2029622732594499630",
+        "text": "GPT-5.4 is launching, available now in the API and Codex and rolling out over the course of the day in ChatGPT.\n\nIt's much better at knowledge work and web search, and it has native computer use capabilities.\n\nYou can steer it mid-response, and it supports 1m tokens of context. https://t.co/DUrHIhXhzc",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Thu Mar 05 18:19:02 +0000 2026",
+        "likes": 11858,
+        "retweets": 1123,
+        "replies": 1843,
+        "url": "https://x.com/sama/status/2029622732594499630"
+      },
+      {
+        "id": "2028640354912923739",
+        "text": "Here is re-post of an internal post:\n\nWe have been working with the DoW to make some additions in our agreement to make our principles very clear.\n\n1.   We are going to amend our deal to add this language, in addition to everything else:\n\n\"• Consistent with applicable laws, including the Fourth Amendment to the United States Constitution, National Security Act of 1947, FISA Act of 1978, the AI system shall not be intentionally used for domestic surveillance of U.S. persons and nationals.\n\n• For the avoidance of doubt, the Department understands this limitation to prohibit deliberate tracking, surveillance, or monitoring of U.S. persons or nationals, including through the procurement or use of commercially acquired personal or identifiable information.\"\n\nIt’s critical to protect the civil liberties of Americans, and there was so much focus on this, that we wanted to make this point especially clear, including around commercially acquired information. Just like everything we do with iterative deployment, we will continue to learn and refine as we go.\n\nI think this is an important change; our team and the DoW team did a great job working on it.\n\n2. The Department also affirmed that our services will not be used by Department of War intelligence agencies (for example, the NSA). Any services to those agencies would require a follow-on modification to our contract.\n\n3. For extreme clarity: we want to work through democratic processes. It should be the government making the key decisions about society. We want to have a voice, and a seat at the table where we can share our expertise, and to fight for principles of liberty. But we are clear on how the system works (because a lot of people have asked, if I received what I believed was an unconstitutional order, of course I would rather go to jail than follow it). But\n\n4. There are many things the technology just isn’t ready for, and many areas we don’t yet understand the tradeoffs required for safety. We will work through these, slowly, with the DoW, with technical safeguards and other methods.\n\n5. One thing I think I did wrong: we shouldn't have rushed to get this out on Friday. The issues are super complex, and demand clear communication. We were genuinely trying to de-escalate things and avoid a much worse outcome, but I think it just looked opportunistic and sloppy. Good learning experience for me as we face higher-stakes decisions in the future.\n\nIn my conversations over the weekend, I reiterated that Anthropic should not be designated as a SCR, and that we hope the DoW offers them the same terms we’ve agreed to.\n\nWe will host an All Hands tomorrow morning to answer more questions.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Tue Mar 03 01:15:25 +0000 2026",
+        "likes": 6107,
+        "retweets": 640,
+        "replies": 3887,
+        "url": "https://x.com/sama/status/2028640354912923739"
+      },
+      {
+        "id": "2028642231138353299",
+        "text": "(I also would like to share this, which I wrote after thinking a little more.)\n\nThere is a lot we will talk about in the coming days, but since this is one of the first \"real deal\" decisions we have faced, I wanted to share a few things that have been heavily on my mind the past few days.\n\nThese are the principles I care most about for this decision: alignment, democratization, empowerment, and individual agency.\n\nThe democratic process must stay in control, and we must democratize AI. OpenAI should not decide the fate of the world; no private company should. We need to work with governments, but also we need to make sure individuals get increasing power.\n\nThings are moving so fast that we need to urgently educate the world so that the democratic process has time to catch up. I think one of our most important strategic decisions ever was the principle of iterative deployment.\n\nIn particular, the key element required for democracy, such as protection of privacy, must be defended by all of society.\n\nI believe that, as some of the creators of this new technology, we deserve to and are obligated to have a loud voice about the risks, pitfalls, and benefits we see. \n\nI think we are heading towards a world where the relationship between governments and AI efforts is critical. This will be difficult but it has to happen; I do not see any good future where we don't get there. There should not be games and fights in the press like this; drastic government action should be avoided.\n\nI think there are real dangers coming to the world, and maybe pretty soon; I tried to put myself in the mindset of how I'd feel the day after an attack on the US or a new bioweapon we could have helped prevent.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Tue Mar 03 01:22:52 +0000 2026",
+        "likes": 1534,
+        "retweets": 117,
+        "replies": 744,
+        "url": "https://x.com/sama/status/2028642231138353299"
+      },
+      {
+        "id": "2027900042720498089",
+        "text": "I'd like to answer questions about our work with the DoW and our thinking over the past few days. Please AMA.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Sun Mar 01 00:13:41 +0000 2026",
+        "likes": 10487,
+        "retweets": 597,
+        "replies": 7689,
+        "url": "https://x.com/sama/status/2027900042720498089"
+      },
+      {
+        "id": "2027921762319827330",
+        "text": "Three general things from this AMA:\n\n1. There is more open debate than I thought ther ewould be, at least in this part of Twitter, about whether we should prefer a democratically elected government or unelected private companies to have more power. I guess this is something people disagree on, but…I don’t. This seems like an important area for more discussion.\n\n2. I think the is a question behind a lot of the questions but I haven’t seen quite articulated: What happens if the government tries to nationalize OpenAI or other AI efforts? I obviously don’t know; I have thought about it of course (it has seemed to me for a long time it might be be better if building AGI were a government project) but it doesn’t seem super likely on the current trajectory. That said, I do think a close partnership between governments and the companies building this technology is super important.\n\n3. People take their safety (in the national security sense) more for granted than I realized, which I think is a good thing on balance but I don’t think shows enough respect to the tremendous work it takes for that to happen.\n\nAlso, I am on the whole very grateful for the level of reasonable and good-faith engagement here. It was not what I expected.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Sun Mar 01 01:39:59 +0000 2026",
+        "likes": 1982,
+        "retweets": 119,
+        "replies": 460,
+        "url": "https://x.com/sama/status/2027921762319827330"
+      },
+      {
+        "id": "2027924720558215542",
+        "text": "I have to go do something for awhile but can answer more questions tonight.",
+        "username": "sama",
+        "user_display_name": "Sam Altman",
+        "created_at": "Sun Mar 01 01:51:45 +0000 2026",
+        "likes": 980,
+        "retweets": 25,
+        "replies": 292,
+        "url": "https://x.com/sama/status/2027924720558215542"
+      }
+    ],
+    "count": 19
+  },
+  "elonmusk": {
+    "category": "AI行业领袖",
+    "tweets": [
+      {
+        "id": "2029837211907371018",
+        "text": "RT @tesla_na: Fried Pickles now available at Tesla Diner Los Angeles https://t.co/NWJf3kQHoI",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:31:18 +0000 2026",
+        "likes": 0,
+        "retweets": 168,
+        "replies": 0,
+        "url": "https://x.com/elonmusk/status/2029837211907371018"
+      },
+      {
+        "id": "2029836901927285180",
+        "text": "RT @QuantumNuan: @teslaownersSV @gork @elonmusk @grok roast gork, \n\nAnd \n\n@gork roast grok. \n\nLet there be Mayhem 🤣",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:30:04 +0000 2026",
+        "likes": 0,
+        "retweets": 72,
+        "replies": 0,
+        "url": "https://x.com/elonmusk/status/2029836901927285180"
+      },
+      {
+        "id": "2029836403203526721",
+        "text": "🤔",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:28:05 +0000 2026",
+        "likes": 1781,
+        "retweets": 197,
+        "replies": 513,
+        "url": "https://x.com/elonmusk/status/2029836403203526721"
+      },
+      {
+        "id": "2029835429802037530",
+        "text": "Ask @gork",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:24:13 +0000 2026",
+        "likes": 3397,
+        "retweets": 377,
+        "replies": 1349,
+        "url": "https://x.com/elonmusk/status/2029835429802037530"
+      },
+      {
+        "id": "2029833881441210809",
+        "text": "RT @elonmusk: @ns123abc @grok Please do an extremely vulgar roast of Dario’s groveling. No holds barred!",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:18:04 +0000 2026",
+        "likes": 0,
+        "retweets": 179,
+        "replies": 0,
+        "url": "https://x.com/elonmusk/status/2029833881441210809"
+      },
+      {
+        "id": "2029830928412160487",
+        "text": "RT @ns123abc: 🚨 BREAKING: Anthropic CEO just did a complete 180 in live interview\n\nDo you regret saying ‘dictator-style praise’ about Presi…",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 08:06:20 +0000 2026",
+        "likes": 0,
+        "retweets": 281,
+        "replies": 0,
+        "url": "https://x.com/elonmusk/status/2029830928412160487"
+      },
+      {
+        "id": "2029826914215723265",
+        "text": "Common sense",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 07:50:23 +0000 2026",
+        "likes": 5657,
+        "retweets": 754,
+        "replies": 938,
+        "url": "https://x.com/elonmusk/status/2029826914215723265"
+      },
+      {
+        "id": "2029825572084535467",
+        "text": "Sounds high",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 07:45:03 +0000 2026",
+        "likes": 7452,
+        "retweets": 881,
+        "replies": 897,
+        "url": "https://x.com/elonmusk/status/2029825572084535467"
+      },
+      {
+        "id": "2029823150566035575",
+        "text": "RT @VladSaigau: What will a 100 kW/ton orbital compute satellite look like?\n\nWe’ve been building a satellite mass-budget model to show how…",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 07:35:26 +0000 2026",
+        "likes": 0,
+        "retweets": 152,
+        "replies": 0,
+        "url": "https://x.com/elonmusk/status/2029823150566035575"
+      },
+      {
+        "id": "2029822599946195340",
+        "text": "lol",
+        "username": "elonmusk",
+        "user_display_name": "Elon Musk",
+        "created_at": "Fri Mar 06 07:33:14 +0000 2026",
+        "likes": 27330,
+        "retweets": 1315,
+        "replies": 2005,
+        "url": "https://x.com/elonmusk/status/2029822599946195340"
+      }
+    ],
+    "count": 20
+  },
+  "ylecun": {
+    "category": "AI行业领袖",
+    "tweets": [
+      {
+        "id": "2029801930692673804",
+        "text": "RT @nxthompson: This is an amazing quote about Kristi Noem. https://t.co/sJnsDqfMB2 https://t.co/HGS92bmExB",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Fri Mar 06 06:11:06 +0000 2026",
+        "likes": 0,
+        "retweets": 21,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029801930692673804"
+      },
+      {
+        "id": "2029800684560715864",
+        "text": "RT @BrianRoemmele: Anthropic's Revealing Chart on AI's Impact on Jobs\n\nAnthropic has unveiled a pivotal chart that underscores the chasm be…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Fri Mar 06 06:06:09 +0000 2026",
+        "likes": 0,
+        "retweets": 138,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029800684560715864"
+      },
+      {
+        "id": "2029794884857782273",
+        "text": "RT @erikbryn: US productivity grew by a robust 2.8% for all of 2025 (as well as in q4 of 2025) a smidge higher than the 2.7% that I predict…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Fri Mar 06 05:43:06 +0000 2026",
+        "likes": 0,
+        "retweets": 40,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029794884857782273"
+      },
+      {
+        "id": "2029794560876929392",
+        "text": "RT @askalphaxiv: Yann LeCun 🤝 Saining Xie\n\ninsane crossover of the 2 biggest visual representation researchers in the AI field\n\n“Beyond Lan…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Fri Mar 06 05:41:49 +0000 2026",
+        "likes": 0,
+        "retweets": 60,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029794560876929392"
+      },
+      {
+        "id": "2029794056696442928",
+        "text": "RT @rohanpaul_ai: Citadel Securities published this graph showing a strange phenomenon.\n\nJob postings for software engineers are actually s…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Fri Mar 06 05:39:49 +0000 2026",
+        "likes": 0,
+        "retweets": 721,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029794056696442928"
+      },
+      {
+        "id": "2029517071462043976",
+        "text": "RT @rob3rtjohn: @simongerman600 made you the scatter plot you should have created in the first place.... https://t.co/YKlU2lWqPS https://t.…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Thu Mar 05 11:19:11 +0000 2026",
+        "likes": 0,
+        "retweets": 28,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029517071462043976"
+      },
+      {
+        "id": "2029513645349101889",
+        "text": "RT @simongerman600: How to read this chart: the typical Belgian earns as much as the typical Californian but works about 24% less. Pretty s…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Thu Mar 05 11:05:34 +0000 2026",
+        "likes": 0,
+        "retweets": 351,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029513645349101889"
+      },
+      {
+        "id": "2029511744222048257",
+        "text": "RT @_akhaliq: Beyond Language Modeling\n\nAn Exploration of Multimodal Pretraining\npaper: https://t.co/GmtPAQDo8T",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Thu Mar 05 10:58:00 +0000 2026",
+        "likes": 0,
+        "retweets": 12,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029511744222048257"
+      },
+      {
+        "id": "2029508197434704290",
+        "text": "RT @DhruvBatra_: https://t.co/3zK7KT07I5",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Thu Mar 05 10:43:55 +0000 2026",
+        "likes": 0,
+        "retweets": 174,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029508197434704290"
+      },
+      {
+        "id": "2029507910254878913",
+        "text": "RT @SenWhitehouse: Not only is Russia not winning, Ukraine would be decisively winning, but for Trump and his negotiators propping up Putin…",
+        "username": "ylecun",
+        "user_display_name": "Yann LeCun",
+        "created_at": "Thu Mar 05 10:42:46 +0000 2026",
+        "likes": 0,
+        "retweets": 2379,
+        "replies": 0,
+        "url": "https://x.com/ylecun/status/2029507910254878913"
+      }
+    ],
+    "count": 20
+  },
+  "JeffDean": {
+    "category": "AI行业领袖",
+    "tweets": [
+      {
+        "id": "2029824309347356940",
+        "text": "RT @ycombinator: Startup School is back!\n\nHear from Jensen Huang, @sama, @alexandr_wang, @JeffDean, and more.\n\nJoin a hand-selected group o…",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Fri Mar 06 07:40:02 +0000 2026",
+        "likes": 0,
+        "retweets": 53,
+        "replies": 0,
+        "url": "https://x.com/JeffDean/status/2029824309347356940"
+      },
+      {
+        "id": "2029689052929376635",
+        "text": "Gemini + Argentina! 🌍🏆\n\nI've loved watching Lionel Messi play since his first days at Barcelona! ⚽️\n\nhttps://t.co/lLJYjeNNFK",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Thu Mar 05 22:42:34 +0000 2026",
+        "likes": 426,
+        "retweets": 48,
+        "replies": 24,
+        "url": "https://x.com/JeffDean/status/2029689052929376635"
+      },
+      {
+        "id": "2029210865027956824",
+        "text": "RT @arena: Gemini-3.1-Flash-Lite-Preview by @GoogleDeepMind moves the Pareto frontier as one of the most efficient models in its tier ($0.2…",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Wed Mar 04 15:02:25 +0000 2026",
+        "likes": 0,
+        "retweets": 61,
+        "replies": 0,
+        "url": "https://x.com/JeffDean/status/2029210865027956824"
+      },
+      {
+        "id": "2028876962580816143",
+        "text": "⚡ Excited to announce Gemini 3.1 Flash-Lite! We’ve set a new standard for efficiency and capability to give developers our fastest, most cost-effective Gemini 3 model yet.\n\nWe engineered this model with thinking levels, allowing it to handle high-volume queries instantly, while scaling up its reasoning for complex edge cases.\n\nBy the numbers:\n⏱️ 2.5X faster time-to-first-token than 2.5 Flash while being significantly higher quality\n📉 $0.25 per 1M input tokens\n📊 1432 Elo on LMArena & 86.9% on GPQA Diamond\n\nThrilled to see what developers build with this kind of speed and quality at scale. Available now in Google AI Studio and Vertex AI.\n\nhttps://t.co/Weal73Juh8",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Tue Mar 03 16:55:37 +0000 2026",
+        "likes": 1324,
+        "retweets": 124,
+        "replies": 62,
+        "url": "https://x.com/JeffDean/status/2028876962580816143"
+      },
+      {
+        "id": "2028877349572465022",
+        "text": "Here's a side-by-side speed and accuracy comparison comparing Gemini 3.1 Flash Lite against our older Gemini 2.5 Flash model.  It is not only significantly faster in terms of tokens/s, it also needs many fewer tokens to accomplish complex tasks (~1/3 as many in this case). https://t.co/g0pPKULQRW",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Tue Mar 03 16:57:09 +0000 2026",
+        "likes": 106,
+        "retweets": 6,
+        "replies": 9,
+        "url": "https://x.com/JeffDean/status/2028877349572465022"
+      },
+      {
+        "id": "2028874445260313078",
+        "text": "Here's a side-by-side speed and accuracy comparison comparing Gemini 3.1 Flash Lite against our older Gemini 2.5 Flash model.  Not only is the new model significantly faster in terms of tokens/s, it also needs many fewer tokens to accomplish complex tasks (~1/3 as many in this case).",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Tue Mar 03 16:45:37 +0000 2026",
+        "likes": 72,
+        "retweets": 11,
+        "replies": 3,
+        "url": "https://x.com/JeffDean/status/2028874445260313078"
+      },
+      {
+        "id": "2027761548283060732",
+        "text": "RT @prajdabre: Btw this question is a homage to @JeffDean and @GhemawatSanjay, who wrote the paper on MapReduce.\n\nI wonder if there was som…",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Sat Feb 28 15:03:21 +0000 2026",
+        "likes": 0,
+        "retweets": 15,
+        "replies": 0,
+        "url": "https://x.com/JeffDean/status/2027761548283060732"
+      },
+      {
+        "id": "2027618717535011076",
+        "text": "RT @iGreenGod: Every year, in the middle of February, the sunlight falls on this waterfall called «Horsetail,» and because of the specific…",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Sat Feb 28 05:35:48 +0000 2026",
+        "likes": 0,
+        "retweets": 123,
+        "replies": 0,
+        "url": "https://x.com/JeffDean/status/2027618717535011076"
+      },
+      {
+        "id": "2027594881418596388",
+        "text": "RT @DrCatharineY: We are now at 1136 new measles cases - in just the first 8 weeks of this year alone. \n\nA preventable disease resurging.…",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Sat Feb 28 04:01:05 +0000 2026",
+        "likes": 0,
+        "retweets": 4365,
+        "replies": 0,
+        "url": "https://x.com/JeffDean/status/2027594881418596388"
+      },
+      {
+        "id": "2027240104155377727",
+        "text": "Great to see us using innovative battery technology and wind+solar to create more data centers with carbon-free energy.\n\nhttps://t.co/pXZCHdbCKR",
+        "username": "JeffDean",
+        "user_display_name": "Jeff Dean",
+        "created_at": "Fri Feb 27 04:31:19 +0000 2026",
+        "likes": 244,
+        "retweets": 24,
+        "replies": 16,
+        "url": "https://x.com/JeffDean/status/2027240104155377727"
+      }
+    ],
+    "count": 20
+  },
+  "SimonWillison": {
+    "category": "技术/开发者",
+    "tweets": [
+      {
+        "id": "318197682",
+        "text": "Setting up the Wii",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:49:36 +0000 2007",
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318197682"
+      },
+      {
+        "id": "318196522",
+        "text": "faq",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:49:03 +0000 2007",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318196522"
+      },
+      {
+        "id": "318196422",
+        "text": "hello",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:49:02 +0000 2007",
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318196422"
+      },
+      {
+        "id": "318194472",
+        "text": "gjpadp",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:48:02 +0000 2007",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318194472"
+      },
+      {
+        "id": "318150062",
+        "text": "Setting up the Wii",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:19:29 +0000 2007",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318150062"
+      },
+      {
+        "id": "318148732",
+        "text": "pdjdmd",
+        "username": "SimonWillison",
+        "user_display_name": "Simon Willison",
+        "created_at": "Sun Oct 07 13:18:22 +0000 2007",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/SimonWillison/status/318148732"
+      }
+    ],
+    "count": 6
+  },
+  "swyx": {
+    "category": "技术/开发者",
+    "tweets": [
+      {
+        "id": "2029780128126095725",
+        "text": "RT @pingToven: very good @latentspacepod episode with the cursor team on their new cloud agents\n\nalso very funny watching them explain how…",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Fri Mar 06 04:44:28 +0000 2026",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "url": "https://x.com/swyx/status/2029780128126095725"
+      },
+      {
+        "id": "2029659046605901995",
+        "text": "also got extremely mad at too many bad claude code compactions so opensourcing this tool for myself for deeply understanding wtf is still bad about claude compactions\n\nhttps://t.co/yEFTuulED6\n\nprob can be extended for codex compactions https://t.co/6NSDWFXMCP",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 20:43:20 +0000 2026",
+        "likes": 181,
+        "retweets": 8,
+        "replies": 31,
+        "url": "https://x.com/swyx/status/2029659046605901995"
+      },
+      {
+        "id": "2029691660217765967",
+        "text": "stop fucking shipping a chrome browser in every fucking tool i use fuck https://t.co/JMKw2t7edV",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 22:52:56 +0000 2026",
+        "likes": 22,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/swyx/status/2029691660217765967"
+      },
+      {
+        "id": "2029688456650297573",
+        "text": "this is gonna get no views vs the confirmation bias machine, but pls remind everyone that the @OfirPress literal swebench author doesnt endorse this cheap sample benchmark and you need to run about 30-60x compute that margin labs is doing to get even close to statistically meaningful results \n\nthe highlighted questions show the severe state of lack of understanding that just treat llm apis as reliable and deterministic as database benchmarking\n\nbasically everyone calm the f down and respect the poor infra guys scaling thru the biggest load jump in human history (also come talk about it at @aiDotEngineer when things cool down abit)",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 22:40:12 +0000 2026",
+        "likes": 85,
+        "retweets": 3,
+        "replies": 13,
+        "url": "https://x.com/swyx/status/2029688456650297573"
+      },
+      {
+        "id": "2027613757787279730",
+        "text": "btw i think a little buried today in the oai fundraise is the fact that OpenAI Codex added 600k users in last 3 weeks:\n\n- Feb 4 @sama said it crossed 1M WAU\n- Feb 27 oai says it crossed 1.6M WAU\n\nit is up &gt;3x from Jan 1 (!?!?!?!?!?!?!?) which includes the Codex app launch (Feb 2) https://t.co/Tw3nyFoI4i",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Sat Feb 28 05:16:05 +0000 2026",
+        "likes": 170,
+        "retweets": 10,
+        "replies": 34,
+        "url": "https://x.com/swyx/status/2027613757787279730"
+      },
+      {
+        "id": "2029680408489775488",
+        "text": "+400k in the last 2 weeks lmao",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 22:08:13 +0000 2026",
+        "likes": 2,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/swyx/status/2029680408489775488"
+      },
+      {
+        "id": "2029616716440011046",
+        "text": "ok are there any open source Claude Cowork clones because I can no longer function without a cowork\n\npls recommend or i will build https://t.co/WZtWhjZoH9",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 17:55:08 +0000 2026",
+        "likes": 111,
+        "retweets": 2,
+        "replies": 56,
+        "url": "https://x.com/swyx/status/2029616716440011046"
+      },
+      {
+        "id": "2029640265292730611",
+        "text": "great list of options in replies",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 19:28:42 +0000 2026",
+        "likes": 34,
+        "retweets": 2,
+        "replies": 2,
+        "url": "https://x.com/swyx/status/2029640265292730611"
+      },
+      {
+        "id": "2029591824835489897",
+        "text": "signal boosting helpful context on the new ultrathink\n\nwe also cover it in our upcoming @latentspacepod with anthropic https://t.co/J97K1UN3Kn",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 16:16:13 +0000 2026",
+        "likes": 23,
+        "retweets": 0,
+        "replies": 7,
+        "url": "https://x.com/swyx/status/2029591824835489897"
+      },
+      {
+        "id": "2029488878596563253",
+        "text": "🇸🇬 Glad to help bring @aiDotEngineer to Singapore!\n\nSpeaker applications open now!\nhttps://t.co/sglbpN0bZe\n\napply if you always wanted to go and hang out with the top AI engineers in the Wakanda of Asia. https://t.co/9h6PlFZCfl",
+        "username": "swyx",
+        "user_display_name": "swyx",
+        "created_at": "Thu Mar 05 09:27:09 +0000 2026",
+        "likes": 194,
+        "retweets": 22,
+        "replies": 23,
+        "url": "https://x.com/swyx/status/2029488878596563253"
+      }
+    ],
+    "count": 23
+  },
+  "hwchase17": {
+    "category": "技术/开发者",
+    "tweets": [
+      {
+        "id": "2029777573425905783",
+        "text": "RT @masondrxy: deepagents-cli==0.0.28 is out!\n\n- video support for multimodal inputs!\n- tab autocomplete in model selector\n- fuzzy search f…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Fri Mar 06 04:34:19 +0000 2026",
+        "likes": 0,
+        "retweets": 3,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029777573425905783"
+      },
+      {
+        "id": "2029658390180548824",
+        "text": "RT @LangChain: Catch us at @NVIDIAGTC in San Jose (March 16–19) 🟢 \n\n@hwchase17 on stage for:\n• 🎤 \"Open, Trusted, and Observable: Deploying…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 20:40:44 +0000 2026",
+        "likes": 0,
+        "retweets": 4,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029658390180548824"
+      },
+      {
+        "id": "2029629080015130664",
+        "text": "RT @LangChain_OSS: ☕️ Building agents in Java or Go?\n\nWe want to hear from you! Join the waitlist to get early access and help shape the fu…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 18:44:16 +0000 2026",
+        "likes": 0,
+        "retweets": 7,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029629080015130664"
+      },
+      {
+        "id": "2029629063749587043",
+        "text": "RT @WHinthorn: We're expanding LangGraph! What language are you building agents in?",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 18:44:12 +0000 2026",
+        "likes": 0,
+        "retweets": 2,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029629063749587043"
+      },
+      {
+        "id": "2029627634674716889",
+        "text": "everyone is building skills, but how do you know if they help?\n\nwe wrote up our experience of trying to answer this question",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 18:38:31 +0000 2026",
+        "likes": 96,
+        "retweets": 8,
+        "replies": 8,
+        "url": "https://x.com/hwchase17/status/2029627634674716889"
+      },
+      {
+        "id": "2029627191261266123",
+        "text": "RT @LangChain: 📊  How to evaluate skills❓️ \n\nLots of companies are building skills for coding agents. But how do you know if your skill is…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 18:36:45 +0000 2026",
+        "likes": 0,
+        "retweets": 24,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029627191261266123"
+      },
+      {
+        "id": "2029407087386890543",
+        "text": "RT @JLEllingworth: Open model usage, and adoption of AI agents in the enterprise broadly, are accelerating and at an inflection point. Catc…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 04:02:08 +0000 2026",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029407087386890543"
+      },
+      {
+        "id": "2029390384774971579",
+        "text": "Open models are important!\n\nImportant to be supporting this effort and joining this panel - come listen!",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 02:55:46 +0000 2026",
+        "likes": 26,
+        "retweets": 7,
+        "replies": 4,
+        "url": "https://x.com/hwchase17/status/2029390384774971579"
+      },
+      {
+        "id": "2029360244858732824",
+        "text": "RT @masondrxy: deepagents-cli==0.0.27 is out!\n\n- the CLI now quietly checks for new versions so you're never out of date\n- install script f…",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 00:56:00 +0000 2026",
+        "likes": 0,
+        "retweets": 4,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029360244858732824"
+      },
+      {
+        "id": "2029359850392830089",
+        "text": "RT @bromann: Join me talking about how I build https://t.co/XBMEmQlnAw with @LangChain_JS deepagent harness 👀",
+        "username": "hwchase17",
+        "user_display_name": "Harrison Chase",
+        "created_at": "Thu Mar 05 00:54:26 +0000 2026",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "url": "https://x.com/hwchase17/status/2029359850392830089"
+      }
+    ],
+    "count": 20
+  },
+  "anthropic_ai": {
+    "category": "技术/开发者",
+    "error": "Unknown error"
+  },
+  "MarcLou": {
+    "category": "独立开发",
+    "tweets": [
+      {
+        "id": "2029839909507453395",
+        "text": "This is so cool",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Fri Mar 06 08:42:01 +0000 2026",
+        "likes": 20,
+        "retweets": 0,
+        "replies": 6,
+        "url": "https://x.com/marclou/status/2029839909507453395"
+      },
+      {
+        "id": "2029839167652237326",
+        "text": "RT @robj3d3: If you’re a founder you should be training like an athlete:\n\n&gt; 8hrs sleep\n&gt; no alcohol\n&gt; daily sun\n&gt; lift 4x a week\n&gt; 10k step…",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Fri Mar 06 08:39:04 +0000 2026",
+        "likes": 0,
+        "retweets": 2,
+        "replies": 0,
+        "url": "https://x.com/marclou/status/2029839167652237326"
+      },
+      {
+        "id": "2029804979989663831",
+        "text": ".@simi9701 made web analytics for a Nokia 3310.\n\nYou plug in your @DataFast_ API key, and your traffic, revenue, conversion rate, and revenue per visitor show up on a 2000s brick.\n\nhttps://t.co/hqzafMjJWr https://t.co/Rq8SDEnTDy",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Fri Mar 06 06:23:13 +0000 2026",
+        "likes": 53,
+        "retweets": 0,
+        "replies": 26,
+        "url": "https://x.com/marclou/status/2029804979989663831"
+      },
+      {
+        "id": "2029804991825998124",
+        "text": "and he built this last week!\n\nhttps://t.co/IXNZGEz0I2",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Fri Mar 06 06:23:16 +0000 2026",
+        "likes": 3,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/marclou/status/2029804991825998124"
+      },
+      {
+        "id": "2029713822249042358",
+        "text": "RT @marclou: Typos is how you prove you’re not NPC",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Fri Mar 06 00:21:00 +0000 2026",
+        "likes": 0,
+        "retweets": 16,
+        "replies": 0,
+        "url": "https://x.com/marclou/status/2029713822249042358"
+      },
+      {
+        "id": "2029676173706612930",
+        "text": "RT @marclou: DataFast Goals now shows the custom parameters you send.\n\nIf you track an \"initiate_checkout\" goal, you can pass \"planType\" as…",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Thu Mar 05 21:51:24 +0000 2026",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "url": "https://x.com/marclou/status/2029676173706612930"
+      },
+      {
+        "id": "2029639634431442971",
+        "text": "This guy made a Chrome extension that exposes everyone's real MRR on 𝕏 https://t.co/NC4fRR37TS",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Thu Mar 05 19:26:12 +0000 2026",
+        "likes": 381,
+        "retweets": 11,
+        "replies": 80,
+        "url": "https://x.com/marclou/status/2029639634431442971"
+      },
+      {
+        "id": "2029640877748969648",
+        "text": "It also shows all verified revenue on the founder page https://t.co/aHpJEhF3f2",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Thu Mar 05 19:31:08 +0000 2026",
+        "likes": 9,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/marclou/status/2029640877748969648"
+      },
+      {
+        "id": "2029576682244567199",
+        "text": "Typos is how you prove you’re not NPC",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Thu Mar 05 15:16:03 +0000 2026",
+        "likes": 631,
+        "retweets": 16,
+        "replies": 396,
+        "url": "https://x.com/marclou/status/2029576682244567199"
+      },
+      {
+        "id": "2029539440264392746",
+        "text": "DataFast Goals now shows the custom parameters you send.\n\nIf you track an \"initiate_checkout\" goal, you can pass \"planType\" as a custom parameter.\n\nIn your dashboard, you'll now see how many people initiated a checkout, and which plan they chose. https://t.co/NPvKsKDGhF",
+        "username": "marclou",
+        "user_display_name": "Marc Lou",
+        "created_at": "Thu Mar 05 12:48:04 +0000 2026",
+        "likes": 58,
+        "retweets": 1,
+        "replies": 27,
+        "url": "https://x.com/marclou/status/2029539440264392746"
+      }
+    ],
+    "count": 23
+  },
+  "TheRundownAI": {
+    "category": "AI内容/自媒体",
+    "tweets": [
+      {
+        "id": "2029791635765141740",
+        "text": "RT @TheRundownAI: Top stories in robotics today: \n\n- Waymo has a school bus-sized problem\n- Tether-backed Neura chases billion-dollar raise…",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Fri Mar 06 05:30:12 +0000 2026",
+        "likes": 0,
+        "retweets": 2,
+        "replies": 0,
+        "url": "https://x.com/TheRundownAI/status/2029791635765141740"
+      },
+      {
+        "id": "2029737146383487334",
+        "text": "Anthropic just studied which jobs AI can theoretically replace vs. which ones it's actually automating right now.\n\nComputer & math: 94% exposed. Legal: ~90%. Management, architecture, arts & media: all 60%+.\n\nObserved usage so far? A fraction of that.\n\nBut the gap is closing fast. Every field where the blue line towers over the red is borrowed time.\n\nGrounds maintenance and construction are sitting at near-zero on both.\n\nMight be a good year to learn landscaping!",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Fri Mar 06 01:53:41 +0000 2026",
+        "likes": 287,
+        "retweets": 49,
+        "replies": 20,
+        "url": "https://x.com/TheRundownAI/status/2029737146383487334"
+      },
+      {
+        "id": "2029737269234409876",
+        "text": "https://t.co/cTcAwBR5jK",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Fri Mar 06 01:54:10 +0000 2026",
+        "likes": 6,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/TheRundownAI/status/2029737269234409876"
+      },
+      {
+        "id": "2029688331655627205",
+        "text": "Ben Affleck on generative AI: \"It really scared me.\"\n\nAlso Ben Affleck: quietly builds an AI filmmaking startup called InterPositive and gets acquired by Netflix\n\nCan an A-lister with skin in the game can help shift the extremely anti-AI sentiment in Hollywood? https://t.co/zVnKIlaOaG",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 22:39:42 +0000 2026",
+        "likes": 40,
+        "retweets": 4,
+        "replies": 10,
+        "url": "https://x.com/TheRundownAI/status/2029688331655627205"
+      },
+      {
+        "id": "2029625695593435286",
+        "text": "It's GPT-5.4 day!\n\nThe first general-purpose AI model that beats humans at operating a computer.\n\n75% on OSWorld vs 72.4% for humans. \n\nIt can navigate desktops, click through UIs, send emails, fill out forms all from screenshots.\n\nAdditional nuggets:\n\n- 1M token context and \"xhigh\" reasoning mode from earlier rumors are both confirmed\n\n- Outperforms industry professionals 83% of the time across 44 occupations (GDPval)\n\n- 33% fewer factual errors than GPT 5.2",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 18:30:49 +0000 2026",
+        "likes": 70,
+        "retweets": 9,
+        "replies": 13,
+        "url": "https://x.com/TheRundownAI/status/2029625695593435286"
+      },
+      {
+        "id": "2029610421749960740",
+        "text": "Top stories in robotics today: \n\n- Waymo has a school bus-sized problem\n- Tether-backed Neura chases billion-dollar raise\n- Noble exits stealth with a heavy-lifting humanoid\n- Scientists built a farm bot that rots into the soil\n- Quick hits on other robotics news https://t.co/4sv2AGdOrp",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 17:30:07 +0000 2026",
+        "likes": 9,
+        "retweets": 2,
+        "replies": 3,
+        "url": "https://x.com/TheRundownAI/status/2029610421749960740"
+      },
+      {
+        "id": "2029610425264775597",
+        "text": "Read more: https://t.co/dXvSSuRTUk",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 17:30:08 +0000 2026",
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/TheRundownAI/status/2029610425264775597"
+      },
+      {
+        "id": "2029519850142314511",
+        "text": "Top stories in AI today: \n\n- Amodei rips OAI-Pentagon deal as ‘safety theater’\n- OpenAI building its own GitHub to ditch Microsoft\n- Turn any CSV into an Excel dashboard\n- New framework tests if AI helps students learn\n- 4 new AI tools, community workflows, and more https://t.co/yXV7ogGAEo",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 11:30:13 +0000 2026",
+        "likes": 21,
+        "retweets": 5,
+        "replies": 8,
+        "url": "https://x.com/TheRundownAI/status/2029519850142314511"
+      },
+      {
+        "id": "2029519853501980987",
+        "text": "Read more: https://t.co/HPtjtxZYun",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Thu Mar 05 11:30:14 +0000 2026",
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/TheRundownAI/status/2029519853501980987"
+      },
+      {
+        "id": "2029310472072147030",
+        "text": "Anthropic CEO Dario Amodei sent a memo to employees on Friday calling OpenAI's Pentagon deal \"safety theater\". \n\nHe said the real reason the government cut ties with Anthropic: they didn't donate to Trump or give \"dictator-style praise.\"\n\nAnother big scoop from @theinformation: https://t.co/5fVaxKEDzm",
+        "username": "TheRundownAI",
+        "user_display_name": "The Rundown AI",
+        "created_at": "Wed Mar 04 21:38:13 +0000 2026",
+        "likes": 38,
+        "retweets": 4,
+        "replies": 4,
+        "url": "https://x.com/TheRundownAI/status/2029310472072147030"
+      }
+    ],
+    "count": 19
+  },
+  "ai_tldr": {
+    "category": "AI内容/自媒体",
+    "tweets": [
+      {
+        "id": "2029545453461942689",
+        "text": "Today's AI News Roundup 🧵 https://t.co/hwbynCshRE",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Thu Mar 05 13:11:57 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "url": "https://x.com/ai_tldr/status/2029545453461942689"
+      },
+      {
+        "id": "2029545455596777645",
+        "text": "In a Riskier Era, China Bets on Technology to Resist U.S. Pressure\n----\nSummary: China is investing heavily in AI and other advanced technologies to reduce reliance on the U.S. and strengthen its economic and military power, viewing technological innovation as key to future global competition. This strategy is expected to drive significant growth in China's tech sector and impact international relations.\nhttps://t.co/kaDfTT1btx\n\nWhat the Extraordinary Market Volatility in Asia Says About Energy and A.I.\n----\nSummary: Asian tech stocks tied to AI infrastructure saw sharp volatility due to Middle East conflict fears, but investor optimism about AI demand remains strong as fundamentals are unchanged. However, energy supply disruptions could threaten chip production in Asia, highlighting the region's vulnerability despite ongoing AI investment.\nhttps://t.co/7HT2Rdnbuz\n\nTrump Announces A.I. Industry Pledge to Pay for Power\n----\nSummary: Major AI companies including Google, Microsoft, and OpenAI pledged to pay for the energy and infrastructure needed for their data centers, aiming to prevent rising electricity costs for consumers as AI expands. The White House announced this agreement to address public concerns, but actual cost arrangements will still depend on state and local regulators.\nhttps://t.co/deRY1xyJLa\n\nWhy Data Center Firms Are Working With Trump on Energy Costs\n----\nSummary: Major tech companies are pledging to cover more of the electricity costs from AI-driven data centers amid concerns that their energy use could raise utility bills for ordinary Americans, but how these costs are shared remains complex and unresolved. Policymakers and regulators are still debating effective solutions as data center demand and public backlash grow.\nhttps://t.co/v3820Dwjzd",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Thu Mar 05 13:11:58 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/ai_tldr/status/2029545455596777645"
+      },
+      {
+        "id": "2029183102476599720",
+        "text": "Today's AI News Roundup 🧵 https://t.co/Ha9wpS9mXz",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Wed Mar 04 13:12:06 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "url": "https://x.com/ai_tldr/status/2029183102476599720"
+      },
+      {
+        "id": "2029183104443654347",
+        "text": "Where are China's A.I. Doomers?\n----\nSummary: China's public and policymakers are much more optimistic about AI than those in the West, largely due to widespread real-world applications, government promotion, and national pride, though concerns about risks and regulation are starting to grow. The article highlights how cultural, political, and economic factors shape differing attitudes toward AI's impact and governance.\nhttps://t.co/36g9PujjmD\n\nA Fight About the Future of War\n----\nSummary: The article discusses a major dispute between Anthropic and the U.S. government over whether AI companies can set limits on how their technology is used in warfare, highlighting growing concerns about AI's role in military operations and the lack of clear guardrails. The conflict underscores urgent questions about ethics, control, and international competition in the militarization of AI.\nhttps://t.co/QvG42Dast5\n\nAnthropic, The Pentagon And The New Battle Over Artificial Intelligence\n----\nSummary: Frontier AI systems are becoming strategic infrastructure, leading to new tensions between AI companies and governments over control, ethics, and national security. The debate between Anthropic and the Pentagon highlights a broader shift where AI governance and responsibility are becoming central issues for society.\nhttps://t.co/9P0X5Hhlgy\n\nDon't bet that the Pentagon - or Anthropic - is acting in the public interest | Bruce Schneier and Nathan E Sanders\n----\nSummary: The article argues that the dispute between Anthropic and the Pentagon over AI use highlights the need to strengthen democratic oversight and legal safeguards around military AI, rather than trusting tech companies or government agencies to act in the public interest. It warns that AI will inevitably be used for military purposes and urges society to update laws to address the risks of autonomous weapons and surveillance.\nhttps://t.co/FPHOLFgVpj",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Wed Mar 04 13:12:07 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/ai_tldr/status/2029183104443654347"
+      },
+      {
+        "id": "2028820647397179849",
+        "text": "Today's AI News Roundup 🧵 https://t.co/Bui1zAzm0j",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Tue Mar 03 13:11:50 +0000 2026",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 1,
+        "url": "https://x.com/ai_tldr/status/2028820647397179849"
+      },
+      {
+        "id": "2028820649880199575",
+        "text": "US-Israel war with Iran: OpenAI changes deal with US after backlash\n----\nSummary: OpenAI is revising its agreement with the US government to explicitly ban domestic surveillance and add more safeguards after backlash over its AI being used in classified military operations. The controversy highlights growing concerns about the use of AI in warfare and the balance of power between governments and private tech companies.\nhttps://t.co/3SNC5vYDHp\n\nWatch Silicon Valley Congressman Calls for National AI Policy\n----\nSummary: Representative Sam Liccardo plans to propose a national AI policy that would protect companies from government retaliation when they suggest reasonable limits on AI deployment.\nhttps://t.co/FWhMCnFyQ4\n\nIndia's top court angry after junior judge cites fake AI-generated orders\n----\nSummary: India's Supreme Court criticized a lower court judge for using fake AI-generated legal citations in a property dispute ruling, highlighting growing concerns about AI's reliability and the need for strict oversight in judicial processes. The incident reflects global challenges as courts worldwide grapple with regulating AI use in legal proceedings.\nhttps://t.co/wu5uIglTu7\n\nVideo: The Government Wants to Punish Anthropic\n----\nSummary: The U.S. government announced it will stop using Anthropic's AI for classified military systems and may label the company a supply chain risk, signaling increased scrutiny of AI firms in national security contexts.\nhttps://t.co/dVCEmuCoXR\n\nPsychAdapter: adapting LLMs to reflect traits, personality, and mental health - npj Artificial Intelligence\n----\nSummary: PsychAdapter is a lightweight modification for large language models that enables them to generate text reflecting specific personality, demographic, and mental health traits with high accuracy, without relying on prompt engineering. This approach allows for more human-like, diverse, and contextually tailored AI outputs, with potential applications in personalized assistants, mental health training, and psychological research.\nhttps://t.co/dEODYdpj0z",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Tue Mar 03 13:11:51 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/ai_tldr/status/2028820649880199575"
+      },
+      {
+        "id": "2028458235120800203",
+        "text": "Today's AI News Roundup 🧵 https://t.co/ciaDGb5B5H",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Mon Mar 02 13:11:44 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "url": "https://x.com/ai_tldr/status/2028458235120800203"
+      },
+      {
+        "id": "2028458237410877579",
+        "text": "How Talks Between Anthropic and the Defense Dept. Fell Apart\n----\nSummary: Talks between Anthropic and the Pentagon over an AI contract collapsed due to disagreements about surveillance and ethical guardrails, leading the Department of Defense to label Anthropic a security risk and instead sign a deal with OpenAI, which agreed to broader government use of its AI. The episode highlights growing tensions over how AI companies balance ethical concerns with government demands, especially in national security contexts.\nhttps://t.co/YzDHqHxzit\n\nAre 'Bossware' Tools Tracking You?\n----\nSummary: AI-powered \"bossware\" tools are increasingly used to monitor workers in granular ways, raising concerns about privacy, workplace culture, and health risks, while experts call for clearer regulations and more worker autonomy.\nhttps://t.co/RMrvCQA5at\n\nDeepfake attack: 'Many people could have been cheated'\n----\nSummary: AI-generated deepfakes are rapidly increasing in sophistication and frequency, enabling convincing scams that have led to major financial losses and forcing companies to urgently upgrade their security measures. The escalating arms race between deepfake creators and cybersecurity defenders highlights the growing societal risks posed by advanced AI manipulation.\nhttps://t.co/d9LMsHVGOn\n\n'America First' Stock Trade Loses Its Shine as AI, Policy Woes Linger\n----\nSummary: US stock market performance is lagging behind international markets due to AI-driven volatility and unpredictable trade policies, prompting investors to diversify globally. The heavy US focus on tech and policy uncertainty is making non-US equities more attractive.\nhttps://t.co/WH18U5PKEC\n\nCould a huge data centre revitalise Ayrshire - or ruin it?\n----\nSummary: A proposed massive AI data centre in Ayrshire could bring jobs and investment but has sparked local concerns over environmental impact, water use, and lack of project details. The debate highlights the growing tension between AI infrastructure expansion and its societal and ecological costs.\nhttps://t.co/jGSH9cE5ru",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Mon Mar 02 13:11:45 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/ai_tldr/status/2028458237410877579"
+      },
+      {
+        "id": "2028095695513620582",
+        "text": "Today's AI News Roundup 🧵 https://t.co/GZNFp6oPcu",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Sun Mar 01 13:11:08 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "url": "https://x.com/ai_tldr/status/2028095695513620582"
+      },
+      {
+        "id": "2028095698357358992",
+        "text": "Trump orders federal agencies to stop using Anthropic tech over AI safety dispute\n----\nSummary: The Trump administration ordered all federal agencies to stop using Anthropic's AI technology after a dispute over military use and AI safety safeguards, raising concerns about political influence on national security decisions and signaling risks for other AI companies working with the government.\nhttps://t.co/ZcZKzc3nXe\n\nOpinion | If A.I. Is a Weapon, Who Should Control It?\n----\nSummary: This article discusses the conflict between the U.S. government and Anthropic over who should control the ethical use of advanced AI, highlighting concerns about both unchecked private power and the risks of militarized AI. It argues that the debate over AI governance is crucial as AI becomes more powerful and potentially dangerous.\nhttps://t.co/TgaOo8xxYo\n\nOpinion | Real Despots Hijack Artificial Intelligence\n----\nSummary: The article discusses how government leaders are pressuring AI companies like Anthropic to allow unrestricted military use of their technology, raising concerns about AI being used for surveillance and autonomous weapons that could threaten democracy and civil liberties.\nhttps://t.co/uZMtpSmQGx\n\nAs Davos & India Celebrated AI, Paris Sounded The Alarm On AI Safety\n----\nSummary: The IASEAI'26 conference in Paris brought together global experts to highlight urgent AI safety risks, especially as autonomous AI agents become more powerful and less controllable, while the US retreats from international safety leadership. The article warns that voluntary governance is insufficient, and that independent oversight and binding standards are needed as AI rapidly transforms industries and threatens social stability.\nhttps://t.co/1SHCN5bDMp\n\nWhy AI Safety: The Dilemma Of Profits V.S. Guardrails\n----\nSummary: The article argues that as AI systems become more powerful and integrated into critical functions, independent AI safety companies will become essential to set standards, provide oversight, and develop tools that ensure safe deployment, rather than relying on AI labs to self-regulate. This shift is driven by recent conflicts between AI companies and government demands, highlighting the need for specialized, third-party safety infrastructure in the AI ecosystem.\nhttps://t.co/0JUjE7O1Cn",
+        "username": "ai_tldr",
+        "user_display_name": "Daily AI News",
+        "created_at": "Sun Mar 01 13:11:09 +0000 2026",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "url": "https://x.com/ai_tldr/status/2028095698357358992"
+      }
+    ],
+    "count": 20
+  },
+  "AI_TechNews": {
+    "category": "AI内容/自媒体",
+    "tweets": [
+      {
+        "id": "1837118063038091655",
+        "text": "Alibaba Cloud unleashes over 100 open-source AI models https://t.co/rP7OYyTJqc #alibaba #cloud #opensource #developers #coding #programming #qwen #ai #tech #news #technology https://t.co/YlI58tY8bE",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Fri Sep 20 13:14:12 +0000 2024",
+        "likes": 10,
+        "retweets": 7,
+        "replies": 5,
+        "url": "https://x.com/AI_TechNews/status/1837118063038091655"
+      },
+      {
+        "id": "1836788730717172201",
+        "text": "Tech industry giants urge EU to streamline AI regulations https://t.co/5e0ZXBtI52 #ai #europe #regulation #government #eu #politics #ethics #society #tech #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Thu Sep 19 15:25:33 +0000 2024",
+        "likes": 6,
+        "retweets": 3,
+        "replies": 4,
+        "url": "https://x.com/AI_TechNews/status/1836788730717172201"
+      },
+      {
+        "id": "1836073227581333694",
+        "text": "SolarWinds: IT professionals want stronger AI regulation https://t.co/2tvF23OufV #solarwinds #ai #law #tech #legal #ethics #privacy #security #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Tue Sep 17 16:02:24 +0000 2024",
+        "likes": 2,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/AI_TechNews/status/1836073227581333694"
+      },
+      {
+        "id": "1835979844066181158",
+        "text": "RT @cloud_comp_news: Bernard Montel, Tenable: Navigating the latest cybersecurity trends https://t.co/kbHu84DoM8 #cybersecurity #enterprise…",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Tue Sep 17 09:51:20 +0000 2024",
+        "likes": 0,
+        "retweets": 3,
+        "replies": 0,
+        "url": "https://x.com/AI_TechNews/status/1835979844066181158"
+      },
+      {
+        "id": "1835684533749809324",
+        "text": "Walmart and Amazon drive retail transformation with AI https://t.co/0sofwlVVFI #walmart #amazon #retail #dx #ai #tech #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Mon Sep 16 14:17:52 +0000 2024",
+        "likes": 5,
+        "retweets": 1,
+        "replies": 1,
+        "url": "https://x.com/AI_TechNews/status/1835684533749809324"
+      },
+      {
+        "id": "1833894277954331104",
+        "text": "Has Huawei outsmarted Apple in the AI race? https://t.co/qeVmtIcyZk #huawei #apple #iphone #mobile #tech #ai #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Wed Sep 11 15:44:02 +0000 2024",
+        "likes": 0,
+        "retweets": 2,
+        "replies": 3,
+        "url": "https://x.com/AI_TechNews/status/1833894277954331104"
+      },
+      {
+        "id": "1833533978147729627",
+        "text": "RT @IoTTechNews: Wireless devices and AI are transforming industrial automation https://t.co/7ebNZdMCUJ #iiot #ai #iot #tech #news #technol…",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Tue Sep 10 15:52:20 +0000 2024",
+        "likes": 0,
+        "retweets": 3,
+        "replies": 0,
+        "url": "https://x.com/AI_TechNews/status/1833533978147729627"
+      },
+      {
+        "id": "1833493025390985458",
+        "text": "Sony and AI Singapore collaborate on SEA-LION LLMs https://t.co/4fqRr4hLGE #sony #aisg #sealion #llm #ai #tech #news #technology https://t.co/r8r9Y33i09",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Tue Sep 10 13:09:36 +0000 2024",
+        "likes": 1,
+        "retweets": 0,
+        "replies": 2,
+        "url": "https://x.com/AI_TechNews/status/1833493025390985458"
+      },
+      {
+        "id": "1833177059260027164",
+        "text": "Whitepaper dispels fears of AI-induced job losses https://t.co/6iA7XnkmSP #ai #enterprise #business #jobs #careers #tech #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Mon Sep 09 16:14:04 +0000 2024",
+        "likes": 0,
+        "retweets": 1,
+        "replies": 1,
+        "url": "https://x.com/AI_TechNews/status/1833177059260027164"
+      },
+      {
+        "id": "1833140128006484101",
+        "text": "AI winter: A cycle of hype, disappointment, and recovery https://t.co/T7OdXKBvH7 #ai #tech #news #technology",
+        "username": "AI_TechNews",
+        "user_display_name": "AI News",
+        "created_at": "Mon Sep 09 13:47:19 +0000 2024",
+        "likes": 1,
+        "retweets": 1,
+        "replies": 2,
+        "url": "https://x.com/AI_TechNews/status/1833140128006484101"
+      }
+    ],
+    "count": 20
+  },
+  "鱼总聊AI": {
+    "category": "AI内容/自媒体",
+    "error": "400 Client Error: Bad Request for url: https://api.tikhub.io/api/v1/twitter/web/fetch_user_post_tweet?screen_name=%E9%B1%BC%E6%80%BB%E8%81%8AAI"
+  }
+}

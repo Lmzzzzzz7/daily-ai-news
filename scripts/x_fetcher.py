@@ -358,11 +358,16 @@ def get_ai_posts_from_list(accounts: list, days: int = 3) -> dict:
 def main():
     """获取关注列表推文"""
     import json
+    from datetime import datetime, timedelta
     
     # 读取账号列表（保持原格式）
     accounts_file = os.path.join(os.path.dirname(__file__), "..", "data", "twitter_accounts.json")
     with open(accounts_file, "r") as f:
         accounts = json.load(f)
+    
+    # 时间筛选：只获取近 N 天的推文
+    DAYS = 3
+    cutoff = datetime.now() - timedelta(days=DAYS)
     
     # 根据 API_PROVIDER 选择获取方式
     if API_PROVIDER == "tikhub":
@@ -377,13 +382,23 @@ def main():
                 tweets = parse_tikhub_tweets(result)
                 
                 if tweets and "error" not in tweets[0]:
+                    # 过滤近期的推文
+                    recent_tweets = []
+                    for tweet in tweets:
+                        try:
+                            tweet_date = datetime.strptime(tweet['created_at'], '%a %b %d %H:%M:%S %z %Y')
+                            if tweet_date.replace(tzinfo=None) >= cutoff:
+                                recent_tweets.append(tweet)
+                        except:
+                            recent_tweets.append(tweet)  # 保留无法解析日期的推文
+                    
                     results[username] = {
                         "category": category,
-                        "tweets": tweets[:10],  # 取最近10条
-                        "count": len(tweets)
+                        "tweets": recent_tweets[:10],  # 取过滤后最近10条
+                        "count": len(recent_tweets)
                     }
                 else:
-                    # 尝试获取原始错误信息
+                    # 尝试
                     error_msg = result.get("data", {}).get("message") or result.get("detail") or (tweets[0].get("error") if tweets else "Unknown error")
                     results[username] = {
                         "category": category,
@@ -398,7 +413,7 @@ def main():
         print(json.dumps(results, ensure_ascii=False, indent=2))
     else:
         # 获取推文 (旧逻辑)
-        result = get_ai_posts_from_list(accounts, days=3)
+        result = get_ai_posts_from_list(accounts, days=DAYS)
         print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

@@ -53,88 +53,23 @@ Product Hunt AI tools launch 2026
 # 3. 模型厂商动态
 Anthropic Claude OR OpenAI ChatGPT update 2026
 
-# 4. AI Agent工作流
-AI agent automation n8n workflow 2026
-
-# 5. 社区讨论
-Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
-
-# 6. 研究动态
+# 4. AI研究/学术
 AI research DeepMind OR Meta AI 2026
+
+# 5. X AI 热门
+AI OR artificial intelligence trending 2026
+
+# 6. Reddit AI 热门
+Reddit ClaudeAI OR LocalLLaMA OR ChatGPT 2026
+
+# 7. 社区热议
+Hacker News AI OR Reddit AI discussion 2026
 ```
 
 ## 输出格式
 
 ```markdown
 ## 今日AI热点 - MMDD
-
----
-
-### 🔥 X AI 热门
-
-1. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-2. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-3. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-4. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-5. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
----
-
-### 🔥 Reddit AI 热门
-
-1. **[帖子摘要]**
-   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
-   - 原文：[帖子链接](https://reddit.com/...))
-   - 要点：用一句话总结帖子核心内容
-   - 热度：⬆️ upvotes | 💬 comments
-
-2. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-3. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-4. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
-
-5. **[帖子摘要]**
-   - 社区：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-   - 热度：⬆️ xxx | 💬 xxx
 
 ---
 
@@ -246,6 +181,74 @@ AI research DeepMind OR Meta AI 2026
    - 来源：xxx
    - 原文：[链接](https://...)
    - 要点：xxx
+
+---
+
+### 🔥 X AI 热门
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+3. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+4. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+5. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：用一句话总结推文正文核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+---
+
+### 🔥 Reddit AI 热门
+
+1. **[帖子摘要]**
+   - 社区：r/ClaudeAI / r/LocalLLaMA / r/ChatGPT
+   - 原文：[帖子链接](https://reddit.com/...))
+   - 要点：用一句话总结帖子核心内容
+   - 热度：⬆️ upvotes | 💬 comments
+
+2. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+3. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+4. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
+
+5. **[帖子摘要]**
+   - 社区：xxx
+   - 原文：[链接](https://...)
+   - 要点：xxx
+   - 热度：⬆️ xxx | 💬 xxx
 
 ---
 
