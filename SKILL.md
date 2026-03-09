@@ -62,8 +62,6 @@ site:reddit.com
 
 # 6. 社区热议
 Hacker News AI OR Reddit AI discussion 2026
-
-# 7. X AI 热门 - 用 x_fetcher.py 结果，不要用 Tavily
 ```
 
 **重要提醒：**
