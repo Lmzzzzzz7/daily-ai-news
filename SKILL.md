@@ -227,31 +227,31 @@ Hacker News AI OR Reddit AI discussion 2026
 
 1. **[帖子摘要]**
    - 社区：r/xxx
-   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
    - 要点：用一句话总结帖子核心内容
    - 热度：⬆️ upvotes | 💬 comments
 
 2. **[帖子摘要]**
    - 社区：r/xxx
-   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 3. **[帖子摘要]**
    - 社区：r/xxx
-   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 4. **[帖子摘要]**
    - 社区：r/xxx
-   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
 5. **[帖子摘要]**
    - 社区：r/xxx
-   - 原文：[帖子链接](https://reddit.com/r/xxx/comments/xxx)
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
    - 要点：xxx
    - 热度：⬆️ xxx | 💬 xxx
 
