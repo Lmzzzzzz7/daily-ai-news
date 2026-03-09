@@ -60,7 +60,7 @@ AI research DeepMind OR Meta AI breakthrough 2026
 # 5. X AI 热门 - 用 x_fetcher.py 结果
 
 # 6. Reddit AI 热门 (Tavily)
-site:reddit.com r/ClaudeAI OR r/LocalLLaMA OR r/ChatGPT 2026
+site:reddit.com AI OR artificial intelligence 2026
 
 # 7. 社区热议 (Tavily)
 Hacker News AI OR Reddit AI discussion 2026
