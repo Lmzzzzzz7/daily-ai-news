@@ -42,7 +42,7 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 ### 2. WebSearch 搜索 - 用于其他 6 个分类
 
-使用 Tavily API 进行搜索，**所有搜索查询必须添加时间限制：within last 3 days**
+使用 Tavily API 进行搜索，**所有搜索结果必须只选最近 3 天的内容，旧内容一律丢弃**
 
 ```
 # 1. AI博主实践分享 (Tavily)
@@ -67,6 +67,7 @@ Hacker News AI OR Reddit AI discussion 2026
 ```
 
 **重要提醒：**
+- 所有分类只选最近 3 天发布的内容，超过 3 天的必须跳过
 - "X AI 热门" 分类必须使用 x_fetcher.py 获取的数据，不要用 Tavily 搜索
 - 其他 6 个分类使用 Tavily 搜索结果
 - 所有 Tavily 搜索必须带时间筛选 `within:last:3d`
