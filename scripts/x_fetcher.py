@@ -394,7 +394,7 @@ def main():
                     
                     results[username] = {
                         "category": category,
-                        "tweets": recent_tweets[:10],  # 取过滤后最近10条
+                        "tweets": recent_tweets[:1],  # 每个账号只取最近1条
                         "count": len(recent_tweets)
                     }
                 else:
