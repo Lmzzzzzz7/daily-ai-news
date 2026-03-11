@@ -5,24 +5,45 @@ description: 每日AI热点采集与推送。采集AI行业热点（包括X/Twit
 
 # Daily AI News - 每日AI热点
 
-## 触发方式
+## 触发指令
 
-用户说以下任一指令时触发：
-- "今日AI热点"
-- "每日AI新闻"
-- "AI热点"
-- "每天AI热点"
+- 今日AI热点
+- 每日AI新闻
+- AI热点
+- 每天AI热点
+
+## 执行流程
+
+### 步骤1：获取X推文
+```bash
+cd skills/daily-ai-news/scripts && python3 x_fetcher.py
+```
+
+### 步骤2：生成日报
+用 Tavily 搜索 AI 热点，按输出格式生成 7 个分类各 5 条内容（共 35 条），保存到 `daily_news.md`
+
+### 步骤3：发送
+```bash
+cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
+```
 
 ## 数据来源
 
-### 1. X (Twitter) - 通过 x_fetcher.py
+### 时间范围
+只采集**最近 3 天**的内容，旧内容一律丢弃。
 
-使用 x_fetcher.py 脚本：
-- 调用 `get_ai_posts_from_list()` 获取关注列表推文（每个博主最新1条）
-- 用 Grok 获取每条推文正文
-- 用 MiniMax 总结要点并质量排序
+### 1. X (Twitter) → "X AI 热门"
 
-### 2. WebSearch 搜索（并行）
+运行脚本获取：`python3 x_fetcher.py`，数据保存在 `data/x_tweets.json`
+
+**X AI 热门必须从 data/x_tweets.json 中筛选**，禁止从其他来源补充。
+
+**智能筛选**：获取推文后，用 LLM 从所有推文中筛选并**按 AI 相关性排序**，选出最相关的前 5 条。筛选标准：
+- 与 AI/大模型/技术强相关
+- 有新闻价值/观点/技术细节
+- 过滤低质量内容（转发、纯媒体、广告、闲聊等）
+
+### 2. Tavily 搜索 → 其他 6 个分类
 
 ```
 # 1. AI博主实践分享
@@ -34,20 +55,41 @@ Product Hunt AI tools launch 2026
 # 3. 模型厂商动态
 Anthropic Claude OR OpenAI ChatGPT update 2026
 
-# 4. AI Agent工作流
-AI agent automation n8n workflow 2026
+# 4. AI研究/学术
+AI research DeepMind OR Meta AI breakthrough 2026
 
-# 5. 社区讨论
-Reddit ClaudeAI OR LocalLLaMA OR Hacker News AI 2026
+# 5. Reddit AI 热门
+site:reddit.com
 
-# 6. 研究动态
-AI research DeepMind OR Meta AI 2026
+# 6. 社区热议
+Hacker News AI OR Reddit AI discussion 2026
 ```
+
+## 硬性要求
+
+- 7 个分类，每分类 5 条，共 **35 条**
+- 每条必须有：标题、原文链接、要点
+- **每个分类必须保证 5 条，宁可重复也不可少于 5 条**
 
 ## 输出格式
 
 ```markdown
 ## 今日AI热点 - MMDD
+
+---
+
+### 🔥 X AI 热门
+
+1. **[推文摘要]**
+   - 作者：@用户名
+   - 原文：[推文链接](https://x.com/xxx/status/xxx)
+   - 要点：一句话总结核心内容
+   - 热度：⬆️ N likes | 🔄 N reposts
+
+2. **[推文摘要]**
+   ...
+
+5条
 
 ---
 
@@ -58,37 +100,7 @@ AI research DeepMind OR Meta AI 2026
    - 原文：[文章标题](https://具体URL)
    - 要点：一句话总结
 
-2. **[内容摘要]**
-   - 作者：@用户名
-   - 原文：[文章标题](https://具体URL)
-   - 要点：一句话总结
-
-3. **[内容摘要]**
-   - 作者：@用户名
-   - 原文：[文章标题](https://具体URL)
-   - 要点：一句话总结
-
----
-
-### 🔥 X AI 热门
-
-1. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-2. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
-
-3. **[推文摘要]**
-   - 作者：@用户名
-   - 原文：[推文链接](https://x.com/xxx/status/xxx)
-   - 要点：用一句话总结推文正文核心内容
-   - 热度：⬆️ N likes | 🔄 N reposts
+5条
 
 ---
 
@@ -98,13 +110,7 @@ AI research DeepMind OR Meta AI 2026
    - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
    - 热度：⬆️ N upvotes
 
-2. **[产品名]** - 一句话描述
-   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
-   - 热度：⬆️ N upvotes
-
-3. **[产品名]** - 一句话描述
-   - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
-   - 热度：⬆️ N upvotes
+5条
 
 ---
 
@@ -115,15 +121,7 @@ AI research DeepMind OR Meta AI 2026
    - 原文：[官方博客](https://具体URL)
    - 要点：关键变化
 
-2. **[更新内容]**
-   - 厂商：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
-
-3. **[更新内容]**
-   - 厂商：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
+5条
 
 ---
 
@@ -134,15 +132,21 @@ AI research DeepMind OR Meta AI 2026
    - 原文：[链接](https://具体URL)
    - 要点：核心发现
 
-2. **[论文/博客标题]**
-   - 来源：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
+5条
 
-3. **[论文/博客标题]**
-   - 来源：xxx
-   - 原文：[链接](https://...)
-   - 要点：xxx
+---
+
+### 🔥 Reddit AI 热门
+
+**注意：链接必须是真实的 reddit.com 帖子链接，禁止伪造**
+
+1. **[帖子摘要]**
+   - 社区：r/xxx
+   - 原文：[帖子链接](https://www.reddit.com/r/xxx/comments/xxx/)
+   - 要点：一句话总结
+   - 热度：⬆️ N upvotes | 💬 N comments
+
+5条
 
 ---
 
@@ -151,25 +155,7 @@ AI research DeepMind OR Meta AI 2026
 1. **[讨论标题]**
    - 来源：r/ClaudeAI / Hacker News
    - 原文：[帖子链接](https://具体URL)
-   - 热度：⬆️ upvotes | 💬 comments
+   - 热度：⬆️ N upvotes | 💬 N comments
 
-2. **[讨论标题]**
-   - 来源：xxx
-   - 原文：[链接](https://...)
-   - 热度：⬆️ xxx | 💬 xxx
-
-3. **[讨论标题]**
-   - 来源：xxx
-   - 原文：[链接](https://...)
-   - 热度：⬆️ xxx | 💬 xxx
+5条
 ```
-
-## 输出要求
-
-- **AI博主实践分享**：来自WebSearch，优先实操类教程、工作流分享
-- **X AI 热门**：来自关注列表推文，Grok 获取正文，MiniMax 总结要点 + 质量排序，取前三
-- **每条热点必须有原文链接**：不是主域名，而是具体文章/帖子URL
-- 按6个分类整理：博主分享、X热门、厂商动态、新产品、研究、社区
-- 优先有实操价值的内容
-- 必须用中文
-- 总共约 17-20 条内容

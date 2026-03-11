@@ -6,6 +6,8 @@ credentials.json
 # 输出文件
 output.md
 pending_send.md
+daily_news.md
+tavily_results.json
 
 # 日志
 *.log
