@@ -99,13 +99,13 @@ def call_tikhub_trending() -> dict:
         return {"error": str(e)}
 
 
-def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False, min_length: int = 80) -> list:
+def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False, min_length: int = 100) -> list:
     """解析 TikHub API 返回的推文数据
     
     Args:
         tikhub_data: TikHub API 返回的数据
         filter_retweets: 是否过滤掉转发推文（默认True）
-        min_length: 推文最短长度要求（默认80字符），低于此长度的会被过滤
+        min_length: 推文最短长度要求（默认100字符），低于此长度的会被过滤
     """
     tweets = []
     
