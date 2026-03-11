@@ -34,9 +34,9 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 ### 1. X (Twitter) → "X AI 热门"
 
-运行脚本获取：`python3 x_fetcher.py`
+运行脚本获取：`python3 x_fetcher.py`，数据保存在 `data/x_tweets.json`
 
-**X AI 热门必须从 x_fetcher.py 输出的 JSON 中筛选**，禁止从其他来源补充。
+**X AI 热门必须从 data/x_tweets.json 中筛选**，禁止从其他来源补充。
 
 **智能筛选**：获取推文后，用 LLM 从所有推文中筛选并**按 AI 相关性排序**，选出最相关的前 5 条。筛选标准：
 - 与 AI/大模型/技术强相关

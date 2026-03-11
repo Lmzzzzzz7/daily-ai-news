@@ -428,10 +428,20 @@ def main():
                 }
         
         print(json.dumps(results, ensure_ascii=False, indent=2))
+        
+        # 保存到文件
+        output_file = os.path.join(os.path.dirname(SCRIPT_DIR), "data", "x_tweets.json")
+        with open(output_file, "w", encoding="utf-8") as f:
+            f.write(json.dumps(results, ensure_ascii=False, indent=2))
     else:
         # 获取推文 (旧逻辑)
         result = get_ai_posts_from_list(accounts, days=DAYS)
         print(json.dumps(result, ensure_ascii=False, indent=2))
+        
+        # 保存到文件
+        output_file = os.path.join(os.path.dirname(SCRIPT_DIR), "data", "x_tweets.json")
+        with open(output_file, "w", encoding="utf-8") as f:
+            f.write(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
