@@ -36,7 +36,9 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 运行脚本获取：`python3 x_fetcher.py`
 
-**【重要】X AI 热门只能使用 x_fetcher.py 输出的数据**，禁止从其他来源（如 Tavily、HN）补充。
+**【强制要求】X AI 热门必须使用 x_fetcher.py 输出的 JSON 数据中的推文，禁止从任何其他来源（如 Tavily、HN、The Verge 等）补充内容。**
+
+如果 x_fetcher.py 返回的推文不足 5 条，**只能从该 JSON 数据中筛选更优质的推文**，而不是补充其他来源。
 
 **智能筛选**：获取推文后，用 LLM 从所有推文中筛选并**按 AI 相关性排序**，选出最相关的前 5 条。筛选标准：
 - 与 AI/大模型/技术强相关
