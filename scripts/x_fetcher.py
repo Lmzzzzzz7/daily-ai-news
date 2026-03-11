@@ -99,8 +99,13 @@ def call_tikhub_trending() -> dict:
         return {"error": str(e)}
 
 
-def parse_tikhub_tweets(tikhub_data: dict) -> list:
-    """解析 TikHub API 返回的推文数据"""
+def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False) -> list:
+    """解析 TikHub API 返回的推文数据
+    
+    Args:
+        tikhub_data: TikHub API 返回的数据
+        filter_retweets: 是否过滤掉转发推文（默认True）
+    """
     tweets = []
     
     if "error" in tikhub_data:
@@ -118,9 +123,16 @@ def parse_tikhub_tweets(tikhub_data: dict) -> list:
         timeline = data.get("timeline", [])
         
         for item in timeline:
+            tweet_text = item.get("text", "")
+            
+            # 过滤转发推文（RT @ 开头或包含 RT @）
+            if filter_retweets:
+                if tweet_text.startswith("RT @") or tweet_text.startswith("RT "):
+                    continue
+            
             tweets.append({
                 "id": item.get("tweet_id", ""),
-                "text": item.get("text", ""),
+                "text": tweet_text,
                 "username": item.get("author", {}).get("screen_name", ""),
                 "user_display_name": item.get("author", {}).get("name", ""),
                 "created_at": item.get("created_at", ""),
@@ -227,7 +239,7 @@ def get_x_trending_topics() -> str:
     if API_PROVIDER == "tikhub":
         # 使用 TikHub 搜索 AI 相关趋势推文
         result = call_tikhub_twitter_search("AI artificial intelligence", limit=20)
-        tweets = parse_tikhub_tweets(result)
+        tweets = parse_tikhub_tweets(result, filter_retweets=True)
         
         if not tweets or "error" in tweets[0]:
             return f"Error: {tweets[0].get('error', 'No tweets found')}"
@@ -258,7 +270,7 @@ def get_account_recent_ai_posts(username: str, days: int = 3) -> str:
     """获取指定账号近期的 AI 相关推文 (TikHub优先)"""
     if API_PROVIDER == "tikhub":
         result = call_tikhub_user_tweets(username, limit=50)
-        tweets = parse_tikhub_tweets(result)
+        tweets = parse_tikhub_tweets(result, filter_retweets=True)
         
         if not tweets or "error" in tweets[0]:
             return f"Error: {tweets[0].get('error', f'No tweets found for @{username}')}"
@@ -379,7 +391,7 @@ def main():
             
             try:
                 result = call_tikhub_user_tweets(username, limit=50)
-                tweets = parse_tikhub_tweets(result)
+                tweets = parse_tikhub_tweets(result, filter_retweets=True)
                 
                 if tweets and "error" not in tweets[0]:
                     # 过滤近期的推文
