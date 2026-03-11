@@ -36,6 +36,8 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 运行脚本获取：`python3 x_fetcher.py`
 
+**【重要】X AI 热门只能使用 x_fetcher.py 输出的数据**，禁止从其他来源（如 Tavily、HN）补充。
+
 **智能筛选**：获取推文后，用 LLM 从所有推文中筛选并**按 AI 相关性排序**，选出最相关的前 5 条。筛选标准：
 - 与 AI/大模型/技术强相关
 - 有新闻价值/观点/技术细节
