@@ -99,12 +99,13 @@ def call_tikhub_trending() -> dict:
         return {"error": str(e)}
 
 
-def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False) -> list:
+def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False, min_length: int = 30) -> list:
     """解析 TikHub API 返回的推文数据
     
     Args:
         tikhub_data: TikHub API 返回的数据
         filter_retweets: 是否过滤掉转发推文（默认True）
+        min_length: 推文最短长度要求（默认30字符），低于此长度的会被过滤
     """
     tweets = []
     
@@ -129,6 +130,10 @@ def parse_tikhub_tweets(tikhub_data: dict, filter_retweets: bool = False) -> lis
             if filter_retweets:
                 if tweet_text.startswith("RT @") or tweet_text.startswith("RT "):
                     continue
+            
+            # 过滤太短的推文
+            if len(tweet_text.strip()) < min_length:
+                continue
             
             tweets.append({
                 "id": item.get("tweet_id", ""),
