@@ -36,58 +36,29 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
 
 运行脚本获取：`python3 x_fetcher.py`
 
+**智能过滤**：获取推文后，用 LLM 过滤低质量内容（转发、纯媒体、广告、闲聊、提问/投票等），保留有新闻/观点/技术/产品/研究价值的内容。
+
 ### 2. Tavily 搜索 → 其他 6 个分类
 
-搜索信源：
+```
+# 1. AI博主实践分享
+Claude Code OR Cursor tips tricks workflow 2026
 
-| 分类 | 搜索关键词 |
-|-----|-----------|
-| AI博主实践分享 | Claude Code OR Cursor tips tricks workflow 2026 |
-| 创业公司/新产品 | Product Hunt AI tools launch 2026 |
-| 模型厂商动态 | Anthropic Claude OR OpenAI ChatGPT update 2026 |
-| AI研究/学术 | AI research DeepMind OR Meta AI breakthrough 2026 |
-| Reddit AI 热门 | site:reddit.com |
-| 社区热议 | Hacker News AI OR Reddit AI discussion 2026 |
+# 2. 创业公司/新产品
+Product Hunt AI tools launch 2026
 
----
+# 3. 模型厂商动态
+Anthropic Claude OR OpenAI ChatGPT update 2026
 
-## X AI 热门 - 智能过滤
+# 4. AI研究/学术
+AI research DeepMind OR Meta AI breakthrough 2026
 
-### 过滤规则
+# 5. Reddit AI 热门
+site:reddit.com
 
-获取推文后，用 LLM 严格过滤以下低质量内容：
-
-| 类型 | 说明 |
-|-----|------|
-| 🚫 转发 | 含 "RT @" 或明显转发 |
-| 📷 纯媒体 | 图片/链接无文字，或 <50 字符 |
-| 📢 广告 | 推广、付费、邀请链接 |
-| 💬 闲聊 | "聊得很好"、"期待交流" 等 |
-| ❓ 提问/投票 | "你怎么看"、"选A还是B" |
-| 📢 声明 | 简单状态更新无详情 |
-
-### 质量标准
-
-保留的推文必须满足**至少一项**：
-
-- 📰 **新闻**：有具体事实、数据、事件
-- 💡 **观点**：有独特看法、分析、预测
-- 🛠️ **技术**：代码、工具、技巧有细节
-- 📦 **产品**：功能、定价、发布日期
-- 🔬 **研究**：论文、实验、数据
-
-### 示例
-
-**应过滤：**
-- ❌ "与Andrew聊得很好，期待再次交流"
-- ❌ "PolyMRR是一个非常酷的指标"
-- ❌ "投票：你更喜欢A还是B？"
-
-**应保留：**
-- ✅ "ChatGPT上线交互式可视化，含滑块、实时图表..."
-- ✅ "Yann LeCun：关于XXX的正确答案，超过45亿美元"
-
-> 过滤后不足 5 条时，宁缺毋滥，最多保留 5 条。
+# 6. 社区热议
+Hacker News AI OR Reddit AI discussion 2026
+```
 
 ---
 
@@ -106,8 +77,10 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 要点：一句话总结核心内容
    - 热度：⬆️ N likes | 🔄 N reposts
 
-2. ...
-（5 条）
+2. **[推文摘要]**
+   ...
+
+5条
 
 ---
 
@@ -117,10 +90,8 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 作者：@用户名 / 博主名
    - 原文：[文章标题](https://具体URL)
    - 要点：一句话总结
-   - 热度：⬆️ N upvotes
 
-2. ...
-（5 条）
+5条
 
 ---
 
@@ -130,8 +101,7 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 原文：[Product Hunt](https://producthunt.com/posts/xxx)
    - 热度：⬆️ N upvotes
 
-2. ...
-（5 条）
+5条
 
 ---
 
@@ -142,8 +112,7 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 原文：[官方博客](https://具体URL)
    - 要点：关键变化
 
-2. ...
-（5 条）
+5条
 
 ---
 
@@ -154,14 +123,13 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 原文：[链接](https://具体URL)
    - 要点：核心发现
 
-2. ...
-（5 条）
+5条
 
 ---
 
 ### 🔥 Reddit AI 热门
 
-> 链接必须是真实的 reddit.com 帖子，禁止伪造
+**注意：链接必须是真实的 reddit.com 帖子链接，禁止伪造**
 
 1. **[帖子摘要]**
    - 社区：r/xxx
@@ -169,8 +137,7 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 要点：一句话总结
    - 热度：⬆️ N upvotes | 💬 N comments
 
-2. ...
-（5 条）
+5条
 
 ---
 
@@ -181,8 +148,7 @@ cd skills/daily-ai-news/scripts && python3 feishu_sender.py ../../daily_news.md
    - 原文：[帖子链接](https://具体URL)
    - 热度：⬆️ N upvotes | 💬 N comments
 
-2. ...
-（5 条）
+5条
 
 ---
 
